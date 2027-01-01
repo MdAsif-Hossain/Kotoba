@@ -1,0 +1,21 @@
+{
+  "title": "News & opinions",
+  "icon": "book-open",
+  "parts": [
+    [
+      "Predictions",
+      "cloud-sun",
+      23
+    ],
+    [
+      "Opinions",
+      "users-round",
+      7
+    ],
+    [
+      "Travel updates",
+      "map-pin",
+      14
+    ]
+  ]
+}
