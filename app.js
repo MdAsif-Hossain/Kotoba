@@ -219,9 +219,6 @@ document.addEventListener('click',e=>{
       window.scrollTo(0,0)
       break
     }
-    case 'manage':return manage()
-    case 'import':return $('#pack').click()
-    case 'install':return install()
     case 'play':return play(arg,control)
     case 'saved':return list(true)
     case 'list':return list(false)

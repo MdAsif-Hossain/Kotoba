@@ -130,8 +130,8 @@ header .wrap{height:62px}.hero{margin:18px 0;padding:21px 34px}h1{font-size:42px
 .grid{grid-template-columns:repeat(3,1fr);margin-bottom:40px}
 .shelf{margin:29px 0 16px}
 .shelf h2{font-size:25px}
-.shelf button{padding:10px 14px;background:white}
-.shelf button:hover{background:var(--pale)}
+
+
 article{padding:23px;background:white;border-radius:19px;border:1px solid var(--border);box-shadow:0 3px 8px #39261904;display:flex;flex-direction:column}
 .course .pic{padding:13px;display:flex;background:#ffe6d9;color:#c54536;border-radius:15px}
 article:nth-child(3n+2) .pic{background:#e0f2e8;color:#27815d}
@@ -153,7 +153,7 @@ article .progress{margin:10px 0 21px;height:6px}
   .summary svg,nav button span{display:none}
   .summary b{font-size:18px}
   .summary{padding:15px 0}
-  .shelf{margin:22px 0 13px}.shelf h2{font-size:21px}.shelf button{font-size:12px;padding:8px}
+  .shelf{margin:22px 0 13px}.shelf h2{font-size:21px}
   .topics{margin:10px 0 15px}article{padding:17px}.course .pic{padding:11px}
   .at-home #metadata button{font-size:12px;padding:10px 14px}
   .at-home h1{font-size:clamp(23px,6vw,32px);letter-spacing:-1.3px}
@@ -185,5 +185,6 @@ article .progress{margin:10px 0 21px;height:6px}
 .quiz-row{display:flex;align-items:center;gap:10px;border-top:1px solid var(--border)}
 .quiz-row .entry{border:0;flex:1;min-width:0}
 .quiz-row .outline{padding:10px;white-space:nowrap;color:var(--red)}
-#jump{width:100%;font:inherit;font-size:15px;color:var(--ink);background:white;border:1px solid var(--border);border-radius:12px;padding:12px;margin:0 0 18px}
+#jump{width:min(55%,310px);font:inherit;font-size:15px;color:var(--ink);background:white;border:1px solid var(--border);border-radius:12px;padding:10px;margin:0}
+@media(max-width:500px){#jump{font-size:13px;padding:9px 5px}}
 article:focus-within{border-color:var(--red)}

@@ -80,6 +80,7 @@ def check_interface(page):
     def click(action):
         page.locator(f'button[data-action="{action}"]:visible').first.click()
 
+    assert page.locator('input[type="file"],[data-action="manage"],[data-action="import"]').count() == 0
     page.select_option("#jump", "20")
     assert page.evaluate("document.activeElement.dataset.action") == "study:20"
     click("pick:20")
