@@ -1,0 +1,21 @@
+{
+  "title": "Travel & experiences",
+  "icon": "map-pin",
+  "parts": [
+    [
+      "Activities",
+      "map-pin",
+      19
+    ],
+    [
+      "Finding things",
+      "search",
+      13
+    ],
+    [
+      "Experiences",
+      "users-round",
+      21
+    ]
+  ]
+}
