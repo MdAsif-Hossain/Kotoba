@@ -4,10 +4,10 @@
     "wordReading": "おいしゃさん",
     "roma": "oishasan",
     "en": "doctor",
-    "exampleReading": "おいしゃさんにききます。",
-    "exampleRoma": "Oishasan ni kikimasu.",
+    "exampleReading": "おいしゃさんにきく。",
+    "exampleRoma": "Oishasan ni kiku.",
     "translation": "I ask the doctor.",
-    "speech": "おいしゃさんにききます。",
+    "speech": "おいしゃさんにきく。",
     "pronunciation": "おいしゃさん"
   },
   {
@@ -15,10 +15,10 @@
     "wordReading": "からだ",
     "roma": "karada",
     "en": "body",
-    "exampleReading": "からだをうごかします。",
-    "exampleRoma": "Karada o ugokashimasu.",
+    "exampleReading": "からだをうごかす。",
+    "exampleRoma": "Karada o ugokasu.",
     "translation": "I move my body.",
-    "speech": "からだおうごかします。",
+    "speech": "からだおうごかす。",
     "pronunciation": "からだ"
   },
   {
@@ -26,10 +26,10 @@
     "wordReading": "咳[せき]",
     "roma": "seki",
     "en": "cough",
-    "exampleReading": "咳[せき]がでます。",
-    "exampleRoma": "Seki ga demasu.",
+    "exampleReading": "咳[せき]がでる。",
+    "exampleRoma": "Seki ga deru.",
     "translation": "I have a cough.",
-    "speech": "せきがでます。",
+    "speech": "せきがでる。",
     "pronunciation": "せき"
   },
   {
@@ -37,10 +37,10 @@
     "wordReading": "みち",
     "roma": "michi",
     "en": "road / street / way",
-    "exampleReading": "このみちはせまいです。",
-    "exampleRoma": "Kono michi wa semai desu.",
+    "exampleReading": "このみちはせまい。",
+    "exampleRoma": "Kono michi wa semai.",
     "translation": "This road is narrow.",
-    "speech": "このみちわせまいです。",
+    "speech": "このみちわせまい。",
     "pronunciation": "みち"
   },
   {
@@ -48,10 +48,10 @@
     "wordReading": "あたたかい",
     "roma": "atatakai",
     "en": "warm",
-    "exampleReading": "あたたかいおちゃをのみます。",
-    "exampleRoma": "Atatakai ocha o nomimasu.",
+    "exampleReading": "あたたかいおちゃをのむ。",
+    "exampleRoma": "Atatakai ocha o nomu.",
     "translation": "I drink warm tea.",
-    "speech": "あたたかいおちゃおのみます。",
+    "speech": "あたたかいおちゃおのむ。",
     "pronunciation": "あたたかい"
   },
   {
@@ -59,10 +59,10 @@
     "wordReading": "だるい",
     "roma": "darui",
     "en": "feel sluggish / feel heavy / languid",
-    "exampleReading": "からだがだるいです。",
-    "exampleRoma": "Karada ga darui desu.",
+    "exampleReading": "からだがだるい。",
+    "exampleRoma": "Karada ga darui.",
     "translation": "I feel sluggish.",
-    "speech": "からだがだるいです。",
+    "speech": "からだがだるい。",
     "pronunciation": "だるい"
   },
   {
@@ -70,10 +70,10 @@
     "wordReading": "ハンサム(な)",
     "roma": "hansamu(na)",
     "en": "handsome",
-    "exampleReading": "ハンサムなひとです。",
-    "exampleRoma": "Hansamu na hito desu.",
+    "exampleReading": "ハンサムなひとだよ。",
+    "exampleRoma": "Hansamu na hito da yo.",
     "translation": "He’s handsome.",
-    "speech": "ハンサムなひとです。",
+    "speech": "ハンサムなひとだよ。",
     "pronunciation": "ハンサムな"
   },
   {
@@ -81,10 +81,10 @@
     "wordReading": "ゆっくり",
     "roma": "yukkuri",
     "en": "slowly / comfortably",
-    "exampleReading": "ゆっくりはなしてください。",
-    "exampleRoma": "Yukkuri hanashite kudasai.",
-    "translation": "Please speak slowly.",
-    "speech": "ゆっくりはなしてください。",
+    "exampleReading": "ゆっくりはなして。",
+    "exampleRoma": "Yukkuri hanashite.",
+    "translation": "Speak slowly.",
+    "speech": "ゆっくりはなして。",
     "pronunciation": "ゆっくり"
   },
   {
@@ -92,10 +92,10 @@
     "wordReading": "かぜを ひきます",
     "roma": "kaze o hikimasu",
     "en": "catch a cold",
-    "exampleReading": "よくかぜをひきます。",
-    "exampleRoma": "Yoku kaze o hikimasu.",
+    "exampleReading": "よくかぜをひく。",
+    "exampleRoma": "Yoku kaze o hiku.",
     "translation": "I often catch a cold.",
-    "speech": "よくかぜおひきます。",
+    "speech": "よくかぜおひく。",
     "pronunciation": "かぜをひきます",
     "dictionary": "ひく",
     "dictionaryRoma": "hiku"
@@ -105,10 +105,10 @@
     "wordReading": "気分[きぶん]が わるい",
     "roma": "kibun ga warui",
     "en": "feel sick / feel unwell",
-    "exampleReading": "きょうは気分[きぶん]がわるいです。",
-    "exampleRoma": "Kyō wa kibun ga warui desu.",
+    "exampleReading": "きょうは気分[きぶん]がわるい。",
+    "exampleRoma": "Kyō wa kibun ga warui.",
     "translation": "I feel sick today.",
-    "speech": "きょうわきぶんがわるいです。",
+    "speech": "きょうわきぶんがわるい。",
     "pronunciation": "きぶんがわるい"
   },
   {
@@ -116,10 +116,10 @@
     "wordReading": "～度[ど]",
     "roma": "～do",
     "en": "... degrees (temperature)",
-    "exampleReading": "ねつがさんじゅうはちどあります。",
-    "exampleRoma": "Netsu ga sanjūhachido arimasu.",
+    "exampleReading": "ねつがさんじゅうはちどある。",
+    "exampleRoma": "Netsu ga sanjūhachido aru.",
     "translation": "I have a fever of 38 degrees.",
-    "speech": "ねつがさんじゅうはちどあります。",
+    "speech": "ねつがさんじゅうはちどある。",
     "pronunciation": "ど"
   },
   {
@@ -127,10 +127,10 @@
     "wordReading": "どうしましたか",
     "roma": "dō shimashita ka",
     "en": "What's wrong? / What happened?",
-    "exampleReading": "どうしましたか？",
-    "exampleRoma": "Dō shimashita ka?",
+    "exampleReading": "どうした？",
+    "exampleRoma": "Dō shita?",
     "translation": "What’s wrong?",
-    "speech": "どうしましたか？",
+    "speech": "どうした？",
     "pronunciation": "どうしましたか"
   },
   {
@@ -138,10 +138,10 @@
     "wordReading": "あたま",
     "roma": "atama",
     "en": "head",
-    "exampleReading": "あたまがいたいです。",
-    "exampleRoma": "Atama ga itai desu.",
+    "exampleReading": "あたまがいたい。",
+    "exampleRoma": "Atama ga itai.",
     "translation": "My head hurts.",
-    "speech": "あたまがいたいです。",
+    "speech": "あたまがいたい。",
     "pronunciation": "あたま"
   },
   {
@@ -149,10 +149,10 @@
     "wordReading": "おなか",
     "roma": "onaka",
     "en": "stomach / belly",
-    "exampleReading": "おなかがすきました。",
-    "exampleRoma": "Onaka ga sukimashita.",
+    "exampleReading": "おなかがすいた。",
+    "exampleRoma": "Onaka ga suita.",
     "translation": "I’m hungry.",
-    "speech": "おなかがすきました。",
+    "speech": "おなかがすいた。",
     "pronunciation": "おなか"
   },
   {
@@ -160,10 +160,10 @@
     "wordReading": "口[くち]",
     "roma": "kuchi",
     "en": "mouth",
-    "exampleReading": "口[くち]をあけます。",
-    "exampleRoma": "Kuchi o akemasu.",
+    "exampleReading": "口[くち]をあける。",
+    "exampleRoma": "Kuchi o akeru.",
     "translation": "I open my mouth.",
-    "speech": "くちおあけます。",
+    "speech": "くちおあける。",
     "pronunciation": "くち"
   },
   {
@@ -171,10 +171,10 @@
     "wordReading": "のど",
     "roma": "nodo",
     "en": "throat",
-    "exampleReading": "のどがいたいです。",
-    "exampleRoma": "Nodo ga itai desu.",
+    "exampleReading": "のどがいたい。",
+    "exampleRoma": "Nodo ga itai.",
     "translation": "I have a sore throat.",
-    "speech": "のどがいたいです。",
+    "speech": "のどがいたい。",
     "pronunciation": "のど"
   },
   {
@@ -182,10 +182,10 @@
     "wordReading": "インフルエンザ",
     "roma": "infuruenza",
     "en": "flu / influenza",
-    "exampleReading": "インフルエンザにかかりました。",
-    "exampleRoma": "Infuruenza ni kakarimashita.",
+    "exampleReading": "インフルエンザにかかった。",
+    "exampleRoma": "Infuruenza ni kakatta.",
     "translation": "I caught the flu.",
-    "speech": "インフルエンザにかかりました。",
+    "speech": "インフルエンザにかかった。",
     "pronunciation": "インフルエンザ"
   },
   {
@@ -193,10 +193,10 @@
     "wordReading": "ねつ",
     "roma": "netsu",
     "en": "fever",
-    "exampleReading": "ねつがあります。",
-    "exampleRoma": "Netsu ga arimasu.",
+    "exampleReading": "ねつがある。",
+    "exampleRoma": "Netsu ga aru.",
     "translation": "I have a fever.",
-    "speech": "ねつがあります。",
+    "speech": "ねつがある。",
     "pronunciation": "ねつ"
   },
   {
@@ -204,10 +204,10 @@
     "wordReading": "はなみず",
     "roma": "hanamizu",
     "en": "runny nose",
-    "exampleReading": "はなみずがでます。",
-    "exampleRoma": "Hanamizu ga demasu.",
+    "exampleReading": "はなみずがでる。",
+    "exampleRoma": "Hanamizu ga deru.",
     "translation": "I have a runny nose.",
-    "speech": "はなみずがでます。",
+    "speech": "はなみずがでる。",
     "pronunciation": "はなみず"
   },
   {
@@ -215,10 +215,10 @@
     "wordReading": "～に かかります",
     "roma": "～ni kakarimasu",
     "en": "catch (an illness) / suffer from",
-    "exampleReading": "インフルエンザにかかりました。",
-    "exampleRoma": "Infuruenza ni kakarimashita.",
+    "exampleReading": "インフルエンザにかかった。",
+    "exampleRoma": "Infuruenza ni kakatta.",
     "translation": "I caught the flu.",
-    "speech": "インフルエンザにかかりました。",
+    "speech": "インフルエンザにかかった。",
     "pronunciation": "にかかります",
     "dictionary": "かかる",
     "dictionaryRoma": "kakaru"
@@ -228,10 +228,10 @@
     "wordReading": "～が いたい",
     "roma": "～ga itai",
     "en": "... hurts / have a pain in ...",
-    "exampleReading": "あしがいたいです。",
-    "exampleRoma": "Ashi ga itai desu.",
+    "exampleReading": "あしがいたい。",
+    "exampleRoma": "Ashi ga itai.",
     "translation": "My leg hurts.",
-    "speech": "あしがいたいです。",
+    "speech": "あしがいたい。",
     "pronunciation": "がいたい"
   },
   {
@@ -239,10 +239,10 @@
     "wordReading": "あさって",
     "roma": "asatte",
     "en": "the day after tomorrow",
-    "exampleReading": "あさってあいましょう。",
-    "exampleRoma": "Asatte aimashō.",
+    "exampleReading": "あさってあおう。",
+    "exampleRoma": "Asatte aō.",
     "translation": "Let’s meet the day after tomorrow.",
-    "speech": "あさってあいましょう。",
+    "speech": "あさってあおう。",
     "pronunciation": "あさって"
   },
   {
@@ -250,10 +250,10 @@
     "wordReading": "ほうちょう",
     "roma": "hōchō",
     "en": "kitchen knife",
-    "exampleReading": "ほうちょうでやさいをきります。",
-    "exampleRoma": "Hōchō de yasai o kirimasu.",
+    "exampleReading": "ほうちょうでやさいをきる。",
+    "exampleRoma": "Hōchō de yasai o kiru.",
     "translation": "I cut vegetables with a kitchen knife.",
-    "speech": "ほうちょうでやさいおきります。",
+    "speech": "ほうちょうでやさいおきる。",
     "pronunciation": "ほうちょう"
   },
   {
@@ -261,10 +261,10 @@
     "wordReading": "おなかが すきます",
     "roma": "onaka ga sukimasu",
     "en": "get hungry",
-    "exampleReading": "ひるにおなかがすきます。",
-    "exampleRoma": "Hiru ni onaka ga sukimasu.",
+    "exampleReading": "ひるにおなかがすく。",
+    "exampleRoma": "Hiru ni onaka ga suku.",
     "translation": "I get hungry at noon.",
-    "speech": "ひるにおなかがすきます。",
+    "speech": "ひるにおなかがすく。",
     "pronunciation": "おなかがすきます",
     "dictionary": "すく",
     "dictionaryRoma": "suku"
@@ -274,10 +274,10 @@
     "wordReading": "つめたい",
     "roma": "tsumetai",
     "en": "cold (to the touch)",
-    "exampleReading": "つめたいみずをください。",
-    "exampleRoma": "Tsumetai mizu o kudasai.",
-    "translation": "Cold water, please.",
-    "speech": "つめたいみずおください。",
+    "exampleReading": "つめたいみず、ちょうだい。",
+    "exampleRoma": "Tsumetai mizu, chōdai.",
+    "translation": "Can I have some cold water?",
+    "speech": "つめたいみず、ちょうだい。",
     "pronunciation": "つめたい"
   },
   {
@@ -285,10 +285,10 @@
     "wordReading": "ねむい",
     "roma": "nemui",
     "en": "sleepy",
-    "exampleReading": "とてもねむいです。",
-    "exampleRoma": "Totemo nemui desu.",
+    "exampleReading": "とてもねむい。",
+    "exampleRoma": "Totemo nemui.",
     "translation": "I’m very sleepy.",
-    "speech": "とてもねむいです。",
+    "speech": "とてもねむい。",
     "pronunciation": "ねむい"
   },
   {
@@ -296,10 +296,10 @@
     "wordReading": "おだいじに",
     "roma": "o-daiji ni",
     "en": "Take care. / Get well soon.",
-    "exampleReading": "どうぞおだいじに。",
-    "exampleRoma": "Dōzo odaijini.",
-    "translation": "Please get well soon.",
-    "speech": "どうぞおだいじに。",
+    "exampleReading": "おだいじにね。",
+    "exampleRoma": "Odaiji ni ne.",
+    "translation": "Get well soon!",
+    "speech": "おだいじにね。",
     "pronunciation": "おだいじに"
   },
   {
@@ -307,10 +307,10 @@
     "wordReading": "おかげさまで",
     "roma": "okagesamade",
     "en": "Thanks to you. / Thank goodness.",
-    "exampleReading": "おかげさまでげんきです。",
-    "exampleRoma": "Okagesamade genki desu.",
+    "exampleReading": "おかげさまでげんきだよ。",
+    "exampleRoma": "Okagesamade genki da yo.",
     "translation": "Thanks to you, I’m well.",
-    "speech": "おかげさまでげんきです。",
+    "speech": "おかげさまでげんきだよ。",
     "pronunciation": "おかげさまで"
   },
   {
@@ -318,10 +318,10 @@
     "wordReading": "どうしたんですか",
     "roma": "dō shitan desu ka",
     "en": "What's the matter? / What happened?",
-    "exampleReading": "どうしたんですか？",
-    "exampleRoma": "Dō shitan desu ka?",
+    "exampleReading": "どうしたの？",
+    "exampleRoma": "Dō shita no?",
     "translation": "What’s the matter?",
-    "speech": "どうしたんですか？",
+    "speech": "どうしたの？",
     "pronunciation": "どうしたんですか"
   },
   {
@@ -329,10 +329,10 @@
     "wordReading": "いっぱい",
     "roma": "ippai",
     "en": "full / a lot",
-    "exampleReading": "おなかがいっぱいです。",
-    "exampleRoma": "Onaka ga ippai desu.",
+    "exampleReading": "おなかがいっぱい。",
+    "exampleRoma": "Onaka ga ippai.",
     "translation": "I’m full.",
-    "speech": "おなかがいっぱいです。",
+    "speech": "おなかがいっぱい。",
     "pronunciation": "いっぱい"
   },
   {
@@ -340,10 +340,10 @@
     "wordReading": "かど",
     "roma": "kado",
     "en": "corner",
-    "exampleReading": "つぎのかどをまがります。",
-    "exampleRoma": "Tsugi no kado o magarimasu.",
+    "exampleReading": "つぎのかどをまがる。",
+    "exampleRoma": "Tsugi no kado o magaru.",
     "translation": "I turn at the next corner.",
-    "speech": "つぎのかどおまがります。",
+    "speech": "つぎのかどおまがる。",
     "pronunciation": "かど"
   },
   {
@@ -351,10 +351,10 @@
     "wordReading": "さいきん",
     "roma": "saikin",
     "en": "recently / lately",
-    "exampleReading": "さいきんいそがしいです。",
-    "exampleRoma": "Saikin isogashii desu.",
+    "exampleReading": "さいきんいそがしい。",
+    "exampleRoma": "Saikin isogashii.",
     "translation": "I’ve been busy lately.",
-    "speech": "さいきんいそがしいです。",
+    "speech": "さいきんいそがしい。",
     "pronunciation": "さいきん"
   },
   {
@@ -362,10 +362,10 @@
     "wordReading": "ジャケット",
     "roma": "jaketto",
     "en": "jacket",
-    "exampleReading": "ジャケットをきます。",
-    "exampleRoma": "Jaketto o kimasu.",
+    "exampleReading": "ジャケットをきる。",
+    "exampleRoma": "Jaketto o kiru.",
     "translation": "I put on a jacket.",
-    "speech": "ジャケットおきます。",
+    "speech": "ジャケットおきる。",
     "pronunciation": "ジャケット"
   },
   {
@@ -373,10 +373,10 @@
     "wordReading": "しつもんします",
     "roma": "shitsumonshimasu",
     "en": "ask a question",
-    "exampleReading": "せんせいにしつもんします。",
-    "exampleRoma": "Sensei ni shitsumonshimasu.",
+    "exampleReading": "せんせいにしつもんする。",
+    "exampleRoma": "Sensei ni shitsumonsuru.",
     "translation": "I ask the teacher a question.",
-    "speech": "せんせいにしつもんします。",
+    "speech": "せんせいにしつもんする。",
     "pronunciation": "しつもんします",
     "dictionary": "しつもんする",
     "dictionaryRoma": "shitsumonsuru"
@@ -386,10 +386,10 @@
     "wordReading": "ねむります",
     "roma": "nemurimasu",
     "en": "sleep",
-    "exampleReading": "よくねむります。",
-    "exampleRoma": "Yoku nemurimasu.",
+    "exampleReading": "よくねむる。",
+    "exampleRoma": "Yoku nemuru.",
     "translation": "I sleep well.",
-    "speech": "よくねむります。",
+    "speech": "よくねむる。",
     "pronunciation": "ねむります",
     "dictionary": "ねむる",
     "dictionaryRoma": "nemuru"
@@ -399,10 +399,10 @@
     "wordReading": "のどが かわきます",
     "roma": "nodo ga kawakimasu",
     "en": "get thirsty",
-    "exampleReading": "はしるとのどがかわきます。",
-    "exampleRoma": "Hashiru to nodo ga kawakimasu.",
+    "exampleReading": "はしるとのどがかわく。",
+    "exampleRoma": "Hashiru to nodo ga kawaku.",
     "translation": "I get thirsty when I run.",
-    "speech": "はしるとのどがかわきます。",
+    "speech": "はしるとのどがかわく。",
     "pronunciation": "のどがかわきます",
     "dictionary": "かわく",
     "dictionaryRoma": "kawaku"
@@ -412,10 +412,10 @@
     "wordReading": "まがります",
     "roma": "magarimasu",
     "en": "turn (a corner/direction)",
-    "exampleReading": "みぎにまがります。",
-    "exampleRoma": "Migi ni magarimasu.",
+    "exampleReading": "みぎにまがる。",
+    "exampleRoma": "Migi ni magaru.",
     "translation": "I turn right.",
-    "speech": "みぎにまがります。",
+    "speech": "みぎにまがる。",
     "pronunciation": "まがります",
     "dictionary": "まがる",
     "dictionaryRoma": "magaru"
@@ -425,10 +425,10 @@
     "wordReading": "～が いい",
     "roma": "～ga ii",
     "en": "... is better / prefer ...",
-    "exampleReading": "おちゃがいいです。",
-    "exampleRoma": "Ocha ga ii desu.",
+    "exampleReading": "おちゃがいい。",
+    "exampleRoma": "Ocha ga ii.",
     "translation": "I’d prefer tea.",
-    "speech": "おちゃがいいです。",
+    "speech": "おちゃがいい。",
     "pronunciation": "がいい"
   },
   {
@@ -436,10 +436,10 @@
     "wordReading": "～ので",
     "roma": "～node",
     "en": "because / since",
-    "exampleReading": "ねむいのでねます。",
-    "exampleRoma": "Nemui node nemasu.",
+    "exampleReading": "ねむいのでねる。",
+    "exampleRoma": "Nemui node neru.",
     "translation": "I’m going to bed because I’m sleepy.",
-    "speech": "ねむいのでねます。",
+    "speech": "ねむいのでねる。",
     "pronunciation": "ので"
   },
   {
@@ -447,10 +447,10 @@
     "wordReading": "けしき",
     "roma": "keshiki",
     "en": "scenery / view",
-    "exampleReading": "けしきがきれいです。",
-    "exampleRoma": "Keshiki ga kirei desu.",
+    "exampleReading": "けしきがきれいだよ。",
+    "exampleRoma": "Keshiki ga kirei da yo.",
     "translation": "The scenery is beautiful.",
-    "speech": "けしきがきれいです。",
+    "speech": "けしきがきれいだよ。",
     "pronunciation": "けしき"
   }
 ]
