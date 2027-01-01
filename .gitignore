@@ -27,3 +27,10 @@
 !/audio/[0-9]*-word.mp3
 !/audio/[0-9]*-spell.mp3
 !/audio/[0-9]*-example.mp3
+# Only these app screenshots belong in the README.
+!/docs/
+!/docs/screenshots/
+!/docs/screenshots/home.png
+!/docs/screenshots/learn.png
+!/docs/screenshots/quiz.png
+!/docs/screenshots/hint.png

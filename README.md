@@ -1,47 +1,49 @@
-# Nihongo-Boss
+# Nihongo Boss
 
-Kotoba is an offline Japanese vocabulary app for JLPT N5. It includes 20 chapters, 60 parts and 1,108 vocabulary entries. Each entry has audio for the word, spelling and example sentence.
+[**Open Kotoba and start learning →**](https://mdasif-hossain.github.io/Nihongo-Boss/)
 
-Open index.html in Chrome or Edge. Use the chapter picker to jump to any chapter. Home lets you resume your last lesson, choose Learn or Quiz for a chapter, open saved words across chapters, adjust display settings, and manage chapter files. Choose Quiz to pick a part and see the last full score. Retrying missed words preserves that score.
+Practice Japanese vocabulary for the JLPT N5, one word at a time. Listen to the pronunciation, read a short example, then test yourself with the romaji hidden. The app is free and requires no account.
 
-Learn uses the left and right arrow keys. Quiz uses 1–4 and Enter. Listen plays the whole word. Spell out separates kana sound groups. The example speaker plays the sentence. Brackets show readings even when romaji is off.
+**20 chapters** · **60 lessons** · **1,108 vocabulary entries** · **3,324 audio clips**
 
-## Local data
+![Kotoba lesson showing the word for Japanese, its hiragana reading, pronunciation controls and a translated example sentence](docs/screenshots/learn.png)
 
-Keep the project together. Use the same index.html path and browser profile to retain progress. Saved words, known words, settings, completed quiz scores and reading positions are browser-local. Switching parts or leaving a quiz ends that attempt. Imported chapters use IndexedDB. Clearing site data can erase progress and imports. Source PDFs and scans are excluded from this repository.
+## Try a five-word quiz
 
-For parts with more than five entries, choose Quick 5 in the quiz menu to practice five words, prioritizing those still being learned. Verb cards from Chapter 4 onward include dictionary forms. Warm-ups follow the first numbered part and practice words follow the last. Example sentences, translations and romanizations were added for this app. Some near-identical English glosses were clarified for quiz choices.
+Choose **Quiz** on a chapter and select **Quick 5** beside a lesson. The app gives priority to words you haven’t marked as known. For lessons with five words or fewer, choose the full quiz.
 
-## Adding or updating a chapter
+| Read the Japanese first | Flip for a pronunciation hint |
+| :---: | :---: |
+| ![Quiz card showing the Japanese question word with its hiragana reading and four choices](docs/screenshots/quiz.png) | ![The same card flipped to show nannin, with the answer choices unchanged](docs/screenshots/hint.png) |
 
-Home → Manage chapters → Import chapter accepts a prepared Kotoba JSON file containing three parts, annotated vocabulary and audio. Review the chapter number before confirming. Updates replace the browser copy, keep matching bookmarks and known words by ID, and clear that chapter’s quiz scores. Keep the JSON file if you want to install it again elsewhere. PDFs need preparation before import.
+Flipping shows how to say the word. You still choose the English meaning yourself. At the end, **Retry missed words** lets you focus on mistakes while keeping your full quiz score.
 
-### Prepare a file locally
+## Learn at your own pace
 
-1. Edit the relevant chapter.json and cards.json files. Chapter 11 is used in the example below. Keep source PDFs and book images out of Git. Set the chapter title and three part names, icons and counts. Icons must exist in icons.js. Use at least four cards per part with unique English answers.
-2. Put the cards in study order. Use a stable integer ID from 11000 to 11999 for Chapter 11, 12000 to 12999 for Chapter 12, and so on. Never reuse an old ID for a different word. Write each kanji group with its reading in square brackets. Include word and example romaji, meanings and translations. Use pronunciation and speech for phonetic word and sentence readings. Pay attention to particles. Give entries with overlapping meanings the same contrastGroup to keep them out of each other’s quiz choices.
-3. From the project root use Python 3.12 with pyopenjtalk-plus, numpy and soundfile. Install the dependencies in a local environment before building. Run the following in PowerShell, replacing 11 with the chapter number.
+- **Listen** plays the whole word. **Spell out** highlights each kana group as you hear it. Adjust the two speeds separately in Settings.
+- **Learn** shows kanji readings in brackets. Turn off romaji when you’re ready to read kana on your own.
+- **Saved** collects bookmarks across chapters. **Mark as known** tracks words you can recall without help.
 
-```powershell
-python -m pip install pyopenjtalk-plus numpy soundfile
-python tools/build.py 11
-python tools/pack.py 11
-```
+![Home page showing chapter progress, saved words, the chapter picker and separate Learn and Quiz buttons](docs/screenshots/home.png)
 
-4. Check the printed readings and listen to the generated clips. Import kotoba-11.json from Home. The generator writes Chapter_11/cards.js and audio files under audio. Rebuilding an existing chapter replaces its generated audio, so keep copies before editing. Chapter 1 uses the original words.js and original audio. It can be packaged with python tools/pack.py 1.
+Use **Jump to a chapter** to find a topic, or **Resume** to return to your last card. On a keyboard, use the arrow keys in Learn, then **1–4** to answer and **Enter** to advance in a quiz.
 
-To bundle a chapter by default on all browsers, load its cards.js before chapters.js in index.html and follow the entries in chapters.js. An imported copy takes precedence on that browser.
+## Use it offline
 
-## Verification
+[Download the ZIP](https://github.com/MdAsif-Hossain/Nihongo-Boss/archive/refs/heads/main.zip), extract it, and open `index.html` in Chrome or Edge. Keep the extracted folders together so the audio and lessons load. No server or build step is required.
 
-Run the following from the project root with Chrome available. The checks use an isolated browser profile. They verify source and generated data, kanji annotations, four distinct answers including the correct card, every audio file and spelling segment, plus quiz navigation and saved words. They cannot judge whether a translation or voice sounds natural.
+Progress, settings, bookmarks and full quiz scores stay in the current browser profile. The website and the downloaded copy have separate progress. Clearing browser data can erase it.
 
-```powershell
+<details>
+<summary>Run the course checks</summary>
+
+With Python 3.12 and Chrome installed, run these commands from the project root.
+
+```shell
 python -m pip install playwright numpy soundfile
 python tools/verify.py
 ```
 
-## Credits
+The checks compare source cards with the bundled lessons, decode the audio, verify spelling timings and quiz choices, and exercise the interface in a temporary browser profile.
 
-Vocabulary is based on the supplied PDFs. Speech was synthesized with pyopenjtalk-plus using HTS Voice Mei by the MMDAgent Project Team (Nagoya Institute of Technology, CC BY 3.0). The assets directory contains license notices for Mei, DM Sans and Lucide.
-
+</details>
