@@ -51,7 +51,13 @@ function prepareQuestion(){
   quiz.flipped=false
   const w=word()
   if(!w)return
-  const distractors=shuffle([...new Map(current().filter(x=>x.en!==w.en).map(x=>[x.en,x])).values()])
+  // Avoid equivalent glosses and explicitly grouped near-synonyms.
+  const meanings=x=>x.en.toLowerCase().split('/').map(s=>s.trim())
+  const answers=meanings(w)
+  const candidates=current().filter(x=>
+    !(w.contrastGroup && x.contrastGroup===w.contrastGroup) &&
+    !meanings(x).some(s=>answers.includes(s)))
+  const distractors=shuffle([...new Map(candidates.map(x=>[x.en,x])).values()])
   quiz.options=shuffle([w,...distractors.slice(0,3)])
 }
 function stop(){

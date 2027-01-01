@@ -12,5 +12,7 @@
   {id:6, title:'Gifts & helpful phrases', icon:'users-round', cards:chapter6,
    parts:[["Giving gifts", "calendar-days", 25], ["Sharing skills", "book-open", 8], ["Requests", "users-round", 24]]},
   {id:7, title:'Outings & invitations', icon:'calendar-days', cards:chapter7,
-   parts:[["Making plans", "calendar-days", 34], ["Invitations", "users-round", 13], ["Going out", "map-pin", 13]]}
+   parts:[["Making plans", "calendar-days", 34], ["Invitations", "users-round", 13], ["Going out", "map-pin", 13]]},
+  {id:8, title:'Describing the world', icon:'cloud-sun', cards:chapter8,
+   parts:[["Places & people", "users-round", 41], ["Taste & senses", "coffee", 24], ["Experiences", "cloud-sun", 10]]}
 ]
