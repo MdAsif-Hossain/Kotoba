@@ -13,7 +13,18 @@ function home(){
       <div>${icon('bookmark')}<span><b>${cards.filter(marked).length}</b> Saved</span></div>
     </div>
     <div class="row shelf"><h2>Chapters</h2>${button('manage',icon('layers')+'Manage chapters','outline')}</div>
+    <select id="jump" aria-label="Jump to chapter">
+      <option value="">Jump to a chapter…</option>
+      ${chapters.map(c=>`<option value="${c.id}">Chapter ${c.id} · ${c.title}</option>`).join('')}
+    </select>
     <div class="grid">${chapters.map(chapterCard).join('')}</div>`
+  $('#jump').onchange=e=>{
+    if(!e.target.value)return
+    const card=$('article [data-action="study:'+e.target.value+'"]')
+    card.closest('article').scrollIntoView({block:'center'})
+    card.focus({preventScroll:true})
+    e.target.value=''
+  }
 }
 function chapterCard(c){
   const n=c.cards.filter(learned).length

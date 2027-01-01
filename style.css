@@ -185,3 +185,5 @@ article .progress{margin:10px 0 21px;height:6px}
 .quiz-row{display:flex;align-items:center;gap:10px;border-top:1px solid var(--border)}
 .quiz-row .entry{border:0;flex:1;min-width:0}
 .quiz-row .outline{padding:10px;white-space:nowrap;color:var(--red)}
+#jump{width:100%;font:inherit;font-size:15px;color:var(--ink);background:white;border:1px solid var(--border);border-radius:12px;padding:12px;margin:0 0 18px}
+article:focus-within{border-color:var(--red)}

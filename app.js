@@ -42,8 +42,12 @@ const shuffle=list=>{
   }
   return result
 }
-function startQuiz(items=current()){
-  quiz={items:shuffle(items),index:0,misses:[]}
+function startQuiz(items=current(),quick=false){
+  if(quick){
+    const pool=shuffle(current()).sort((a,b)=>Number(learned(a))-Number(learned(b)))
+    items=pool.slice(0,5)
+  }
+  quiz={items:shuffle(items),index:0,misses:[],quick}
   prepareQuestion()
 }
 function prepareQuestion(){
@@ -202,8 +206,7 @@ document.addEventListener('click',e=>{
       selectChapter(id)
       progress.part=i
       dialog.close()
-      const pool=shuffle(current()).sort((a,b)=>Number(learned(a))-Number(learned(b)))
-      startQuiz(pool.slice(0,5))
+      startQuiz(current(),true)
       window.scrollTo(0,0)
       break
     }
@@ -249,7 +252,7 @@ document.addEventListener('click',e=>{
     case 'known':toggle('known');break
     case 'learn':quiz=null;break
     case 'quiz':if(!quiz)startQuiz();break
-    case 'restart':startQuiz();break
+    case 'restart':startQuiz(current(),quiz.quick);break
     case 'retry':startQuiz(quiz.misses);break
     case 'answer':
       quiz.answer=quiz.options[arg]

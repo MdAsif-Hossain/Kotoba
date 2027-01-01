@@ -18,6 +18,7 @@
 !/tools/
 !/tools/build.py
 !/tools/pack.py
+!/tools/verify.py
 !/Chapter_[0-9]*/
 !/Chapter_[0-9]*/chapter.json
 !/Chapter_[0-9]*/cards.json
