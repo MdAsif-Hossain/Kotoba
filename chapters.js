@@ -34,5 +34,7 @@
   {id:17, title:'Travel & experiences', icon:'map-pin', cards:chapter17,
    parts:[["Activities", "map-pin", 19], ["Finding things", "search", 13], ["Experiences", "users-round", 21]]},
   {id:18, title:'Home & schedules', icon:'house', cards:chapter18,
-   parts:[["At home", "house", 15], ["Plans & tasks", "list", 15], ["After class", "book-open", 8]]}
+   parts:[["At home", "house", 15], ["Plans & tasks", "list", 15], ["After class", "book-open", 8]]},
+  {id:19, title:'School & life changes', icon:'graduation-cap', cards:chapter19,
+   parts:[["School years", "graduation-cap", 25], ["Conditions", "cloud-sun", 5], ["Around town", "map-pin", 13]]}
 ]

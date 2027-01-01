@@ -1,0 +1,21 @@
+{
+  "title": "School & life changes",
+  "icon": "graduation-cap",
+  "parts": [
+    [
+      "School years",
+      "graduation-cap",
+      25
+    ],
+    [
+      "Conditions",
+      "cloud-sun",
+      5
+    ],
+    [
+      "Around town",
+      "map-pin",
+      13
+    ]
+  ]
+}
