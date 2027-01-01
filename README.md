@@ -1,8 +1,8 @@
 # Nihongo Boss
 
-[**Open Kotoba and start learning →**](https://mdasif-hossain.github.io/Nihongo-Boss/)
+[**Start learning online →**](https://mdasif-hossain.github.io/Nihongo-Boss/)
 
-Practice Japanese vocabulary for the JLPT N5, one word at a time. Listen to the pronunciation, read a short example, then test yourself with the romaji hidden. The app is free and requires no account.
+Practice Japanese vocabulary for the JLPT N5, one word at a time. Listen to the pronunciation, read a short example, then test yourself with the romaji hidden. Open the app in your browser for free. No download or account is required.
 
 **20 chapters** · **60 lessons** · **1,108 vocabulary entries** · **3,324 audio clips**
 
@@ -28,22 +28,4 @@ Flipping shows how to say the word. You still choose the English meaning yoursel
 
 Use **Jump to a chapter** to find a topic, or **Resume** to return to your last card. On a keyboard, use the arrow keys in Learn, then **1–4** to answer and **Enter** to advance in a quiz.
 
-## Use it offline
-
-[Download the ZIP](https://github.com/MdAsif-Hossain/Nihongo-Boss/archive/refs/heads/main.zip), extract it, and open `index.html` in Chrome or Edge. Keep the extracted folders together so the audio and lessons load. No server or build step is required.
-
-Progress, settings, bookmarks and full quiz scores stay in the current browser profile. The website and the downloaded copy have separate progress. Clearing browser data can erase it.
-
-<details>
-<summary>Run the course checks</summary>
-
-With Python 3.12 and Chrome installed, run these commands from the project root.
-
-```shell
-python -m pip install playwright numpy soundfile
-python tools/verify.py
-```
-
-The checks compare source cards with the bundled lessons, decode the audio, verify spelling timings and quiz choices, and exercise the interface in a temporary browser profile.
-
-</details>
+Your browser saves your progress, bookmarks, settings and quiz scores on this device. Use the same browser profile to pick up where you left off. Clearing site data can erase your progress.
