@@ -1,0 +1,21 @@
+{
+  "title": "Clothing & habits",
+  "icon": "user-round",
+  "parts": [
+    [
+      "What to wear",
+      "shopping-bag",
+      24
+    ],
+    [
+      "People & work",
+      "users-round",
+      13
+    ],
+    [
+      "How often",
+      "calendar-days",
+      23
+    ]
+  ]
+}

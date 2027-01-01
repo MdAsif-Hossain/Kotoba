@@ -24,5 +24,7 @@
   {id:12, title:'Groceries & daily life', icon:'shopping-bag', cards:chapter12,
    parts:[["Groceries", "shopping-bag", 21], ["Getting ready", "check", 8], ["Home & moves", "house", 12]]},
   {id:13, title:'Actions in order', icon:'list', cards:chapter13,
-   parts:[["Daily habits", "clock", 11], ["Instructions", "list", 11], ["Start & finish", "check", 8]]}
+   parts:[["Daily habits", "clock", 11], ["Instructions", "list", 11], ["Start & finish", "check", 8]]},
+  {id:14, title:'Clothing & habits', icon:'user-round', cards:chapter14,
+   parts:[["What to wear", "shopping-bag", 24], ["People & work", "users-round", 13], ["How often", "calendar-days", 23]]}
 ]
