@@ -33,9 +33,9 @@ function chapterCard(c){
 }
 function choosePart(id){
   const c=chapters.find(c=>c.id===id)
-  show('Chapter '+id+' · Quiz',c.parts.map(([name,img,count],i)=>{
+  show('Chapter '+id+' · Quiz','<p class="muted">Choose a full quiz or practice five words, starting with ones you haven’t marked as known.</p>'+c.parts.map(([name,img,count],i)=>{
     const score=state.progress[id]?.scores[i]
-    return button('begin:'+id+'-'+i,icon(img)+`<span>Part ${i+1} · ${name}<small>${count} questions${score==null?'':' · Last score '+score+'/'+count}</small></span>`+icon('chevron-right'),'entry')
+    return `<div class="quiz-row">${button('begin:'+id+'-'+i,icon(img)+`<span>Part ${i+1} · ${name}<small>${count} questions${score==null?'':' · Last score '+score+'/'+count}</small></span>`+icon('chevron-right'),'entry')}${button('quick:'+id+'-'+i,'Quick 5','outline','Practice five words from part '+(i+1))}</div>`
   }).join(''))
 }
 function manage(){
@@ -86,6 +86,7 @@ function validate(c){
   for(const w of c.cards){
     check(Number.isInteger(w.id)&&(c.id===1?w.id>=0&&w.id<1000:Math.floor(w.id/1000)===c.id))
     for(const key of ['wordReading','en','roma','exampleReading','exampleRoma','translation'])check(safe(w[key]))
+    if(w.dictionary!=null)check(safe(w.dictionary)&&safe(w.dictionaryRoma))
     for(const text of [w.wordReading,w.exampleReading])check(!/[一-龯]/.test(text.replace(/[一-龯]+\[[ぁ-ん・]+\]/g,'')))
     check(Array.isArray(w.units)&&w.units.length&&w.units.every(safe))
     check(Array.isArray(w.ends)&&w.ends.length===w.units.length&&w.ends.every(Number.isFinite))
@@ -124,5 +125,6 @@ async function install(){
   dialog.close()
   render()
 }
+
 
 

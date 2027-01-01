@@ -4,5 +4,7 @@
   {id:2, title:'Objects & shopping', icon:'shopping-bag', cards:chapter2,
    parts:[['Everyday items','backpack',34],['This & that','languages',9],['Shopping','store',24]]},
   {id:3, title:'Places & time', icon:'clock', cards:chapter3,
-   parts:[['Places','map-pin',40],['Telling time','clock',17],['Days & plans','calendar-days',16]]}
+   parts:[['Places','map-pin',40],['Telling time','clock',17],['Days & plans','calendar-days',16]]},
+  {id:4, title:'Routines & travel', icon:'map-pin', cards:chapter4,
+   parts:[["Daily life", "clock", 20], ["Getting around", "map-pin", 16], ["Time & cost", "calendar-days", 18]]}
 ]

@@ -1,5 +1,6 @@
 ﻿"""Build a chapter script and local MP3 files from annotated cards."""
 import json,re,sys
+from functools import lru_cache
 from pathlib import Path
 import numpy as np
 import soundfile as sf
@@ -8,6 +9,7 @@ import pyopenjtalk as j
 def kana(text):
     return re.sub(r'[一-龯]+\[([ぁ-ん・]+)\]',r'\1',text)
 
+@lru_cache(maxsize=384)
 def speak(text,speed):
     samples,rate=j.tts(text,speed=speed)
     assert rate==48000
@@ -34,6 +36,7 @@ def build(ch):
         i=w['id']
         assert (0<=i<1000 if ch==1 else ch*1000<=i<(ch+1)*1000)
         t=kana(w['wordReading']).replace('～','').replace(' ','').replace('(','、').replace(')','').replace('／','、').replace('・','、')
+        t=t.replace('？','').replace('…','')
         units=re.findall('[^、][ゃゅょャュョァィゥェォーっッ]*',t)
         if ch==1:
             units=w['units']
@@ -45,6 +48,10 @@ def build(ch):
         text=re.sub(r'\[[^]]+\]','',w['exampleReading'])
         ex=w.get('speech',text)
         spoken=w.get('pronunciation',sound(t))
+        if ch>=4:
+            # Use the reviewed phonetic readings, including particle pronunciations.
+            spoken=sound(spoken)
+            ex=sound(ex)
         if ch==1:
             spoken={38:'コンニチワ',60:'ハハ'}.get(i,t)
             ex={8:'チチワイシャデス。',48:'アシタワニューガクシキデス。',54:'ナンサイデスカ。',60:'ハハワニホンジンデス。',72:'センセーワニホンジンデス。',63:'イモートワジュッサイデス。'}.get(i,ex)

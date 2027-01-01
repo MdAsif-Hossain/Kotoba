@@ -181,3 +181,7 @@ article .progress{margin:10px 0 21px;height:6px}
 .front .word:not(.long){font-size:min(13cqi,64px)}
 .front .word.long{font-size:clamp(22px,8.5cqi,46px);text-wrap:balance}
 @media(max-height:850px) and (min-width:761px){.front .word:not(.long){font-size:min(13cqi,50px)}}
+.dictionary{margin-top:8px}
+.quiz-row{display:flex;align-items:center;gap:10px;border-top:1px solid var(--border)}
+.quiz-row .entry{border:0;flex:1;min-width:0}
+.quiz-row .outline{padding:10px;white-space:nowrap;color:var(--red)}

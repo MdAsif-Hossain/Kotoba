@@ -137,6 +137,7 @@ function study(w){
     ${quiz?flashcard(w,japanese):japanese}
     ${!quiz&&state.romaji?'<div class="romaji">'+w.roma+'</div>':''}
     ${quiz?'':'<div class="meaning">'+w.en+'</div>'}
+    ${!quiz&&w.dictionary?`<div class="muted dictionary">Dictionary form · <span lang="ja">${withReadings(w.dictionary)}</span>${state.romaji?' · '+w.dictionaryRoma:''}</div>`:''}
     <div class="play">${button('play:word',icon('volume-2')+'Listen')}${button('play:spell',icon('audio-lines')+'Spell out')}</div></div>`
 }
 function lesson(w){
@@ -190,6 +191,16 @@ document.addEventListener('click',e=>{
     case 'home':chapter=null;quiz=null;window.scrollTo(0,0);break
     case 'study':selectChapter(+arg);window.scrollTo(0,0);break
     case 'pick':return choosePart(+arg)
+    case 'quick':{
+      const [id,i]=arg.split('-').map(Number)
+      selectChapter(id)
+      progress.part=i
+      dialog.close()
+      const pool=shuffle(current()).sort((a,b)=>Number(learned(a))-Number(learned(b)))
+      startQuiz(pool.slice(0,5))
+      window.scrollTo(0,0)
+      break
+    }
     case 'begin':{
       const [id,i]=arg.split('-').map(Number)
       selectChapter(id)

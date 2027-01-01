@@ -1,0 +1,21 @@
+{
+  "title": "Routines & travel",
+  "icon": "map-pin",
+  "parts": [
+    [
+      "Daily life",
+      "clock",
+      20
+    ],
+    [
+      "Getting around",
+      "map-pin",
+      16
+    ],
+    [
+      "Time & cost",
+      "calendar-days",
+      18
+    ]
+  ]
+}
