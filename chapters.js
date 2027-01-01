@@ -6,5 +6,7 @@
   {id:3, title:'Places & time', icon:'clock', cards:chapter3,
    parts:[['Places','map-pin',40],['Telling time','clock',17],['Days & plans','calendar-days',16]]},
   {id:4, title:'Routines & travel', icon:'map-pin', cards:chapter4,
-   parts:[["Daily life", "clock", 20], ["Getting around", "map-pin", 16], ["Time & cost", "calendar-days", 18]]}
+   parts:[["Daily life", "clock", 20], ["Getting around", "map-pin", 16], ["Time & cost", "calendar-days", 18]]},
+  {id:5, title:'Food & daily activities', icon:'coffee', cards:chapter5,
+   parts:[["Meals & hobbies", "coffee", 33], ["Getting there", "map-pin", 15], ["Everyday skills", "book-open", 26]]}
 ]

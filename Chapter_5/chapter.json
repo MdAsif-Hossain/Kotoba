@@ -1,0 +1,21 @@
+{
+  "title": "Food & daily activities",
+  "icon": "coffee",
+  "parts": [
+    [
+      "Meals & hobbies",
+      "coffee",
+      33
+    ],
+    [
+      "Getting there",
+      "map-pin",
+      15
+    ],
+    [
+      "Everyday skills",
+      "book-open",
+      26
+    ]
+  ]
+}
