@@ -22,5 +22,7 @@
   {id:11, title:'Skills & services', icon:'store', cards:chapter11,
    parts:[["Things I can do", "book-open", 23], ["Hobbies", "users-round", 4], ["Using services", "store", 25]]},
   {id:12, title:'Groceries & daily life', icon:'shopping-bag', cards:chapter12,
-   parts:[["Groceries", "shopping-bag", 21], ["Getting ready", "check", 8], ["Home & moves", "house", 12]]}
+   parts:[["Groceries", "shopping-bag", 21], ["Getting ready", "check", 8], ["Home & moves", "house", 12]]},
+  {id:13, title:'Actions in order', icon:'list', cards:chapter13,
+   parts:[["Daily habits", "clock", 11], ["Instructions", "list", 11], ["Start & finish", "check", 8]]}
 ]

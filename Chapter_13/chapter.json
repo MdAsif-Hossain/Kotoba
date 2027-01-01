@@ -1,0 +1,21 @@
+{
+  "title": "Actions in order",
+  "icon": "list",
+  "parts": [
+    [
+      "Daily habits",
+      "clock",
+      11
+    ],
+    [
+      "Instructions",
+      "list",
+      11
+    ],
+    [
+      "Start & finish",
+      "check",
+      8
+    ]
+  ]
+}
