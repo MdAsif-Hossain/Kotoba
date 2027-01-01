@@ -28,5 +28,7 @@
   {id:14, title:'Clothing & habits', icon:'user-round', cards:chapter14,
    parts:[["What to wear", "shopping-bag", 24], ["People & work", "users-round", 13], ["How often", "calendar-days", 23]]},
   {id:15, title:'Rules & requests', icon:'list', cards:chapter15,
-   parts:[["Public spaces", "map-pin", 14], ["Instructions", "list", 15], ["Deadlines", "clock", 20]]}
+   parts:[["Public spaces", "map-pin", 14], ["Instructions", "list", 15], ["Deadlines", "clock", 20]]},
+  {id:16, title:'Health & feelings', icon:'user-round', cards:chapter16,
+   parts:[["Symptoms", "user-round", 21], ["Checking in", "users-round", 8], ["Everyday needs", "coffee", 11]]}
 ]

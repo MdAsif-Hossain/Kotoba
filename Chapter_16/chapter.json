@@ -1,0 +1,21 @@
+{
+  "title": "Health & feelings",
+  "icon": "user-round",
+  "parts": [
+    [
+      "Symptoms",
+      "user-round",
+      21
+    ],
+    [
+      "Checking in",
+      "users-round",
+      8
+    ],
+    [
+      "Everyday needs",
+      "coffee",
+      11
+    ]
+  ]
+}
