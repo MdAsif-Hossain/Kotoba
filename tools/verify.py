@@ -54,6 +54,12 @@ def check_course(page):
         for card in cards:
             assert card["id"] not in ids
             ids.add(card["id"])
+            if chapter["id"] >= 11:
+                # The fixed mealtime greeting is also used among friends.
+                sentence = card["exampleReading"].replace("いただきます", "")
+                assert not re.search("です|でした|ます|ました|ません|ましょう|ください", sentence), card["id"]
+                assert not re.search(r"(desu|deshita|masu|mashita|masen|mashō|kudasai)\b",
+                                     card["exampleRoma"].replace("itadakimasu", "")), card["id"]
             check_card(card)
     print(f"{len(ids)} cards and {3 * len(ids)} audio clips checked")
     failures = page.evaluate("""() => {
@@ -102,6 +108,7 @@ def check_interface(page):
     click("restart")
     assert page.evaluate("quiz.items.length===5")
     click("learn")
+    assert page.locator(".example small").text_content() == "Informal example"
     for mode in ("word", "spell", "example"):
         click("play:" + mode)
         page.wait_for_function("!audio.paused && audio.currentTime > 0.05")

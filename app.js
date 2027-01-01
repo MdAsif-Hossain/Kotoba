@@ -108,13 +108,17 @@ function spell(w,index){
   audio.ontimeupdate=highlight
   highlight()
 }
+const informalExamples=()=>chapter.id>=11 && chapter.id<=20
 function play(type,control,index){
   stop(index!==undefined)
   const file=word().id+'-'+type+'.mp3'
   const speed=type==='spell'?state.spellSpeed:state.listenSpeed
   const rate=speed/(word().nativeSpeed?.[type] || 1)
   audio.defaultPlaybackRate=rate
-  if(index===undefined)audio.src=chapter.audio?.[file] || 'audio/'+file+(type==='spell'?'?v=nemo1':'')
+  if(index===undefined){
+    const version=type==='spell'?'?v=nemo1':type==='example' && informalExamples()?'?v=casual1':''
+    audio.src=chapter.audio?.[file] || 'audio/'+file+version
+  }
   audio.playbackRate=rate
   audio.preservesPitch=true
   control.classList.add('playing')
@@ -175,7 +179,7 @@ function study(w){
 }
 function lesson(w){
   const last=position()===current().length-1
-  return `${state.examples?`<div class="example"><div><small>Example sentence</small>
+  return `${state.examples?`<div class="example"><div><small>${informalExamples()?'Informal example':'Example sentence'}</small>
     <div lang="ja">${withReadings(w.exampleReading)}</div>
     ${state.romaji?'<div class="example-roma">'+w.exampleRoma+'</div>':''}
     <div class="muted">${w.translation}</div></div>
