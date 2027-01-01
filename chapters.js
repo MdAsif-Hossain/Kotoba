@@ -32,5 +32,7 @@
   {id:16, title:'Health & feelings', icon:'user-round', cards:chapter16,
    parts:[["Symptoms", "user-round", 21], ["Checking in", "users-round", 8], ["Everyday needs", "coffee", 11]]},
   {id:17, title:'Travel & experiences', icon:'map-pin', cards:chapter17,
-   parts:[["Activities", "map-pin", 19], ["Finding things", "search", 13], ["Experiences", "users-round", 21]]}
+   parts:[["Activities", "map-pin", 19], ["Finding things", "search", 13], ["Experiences", "users-round", 21]]},
+  {id:18, title:'Home & schedules', icon:'house', cards:chapter18,
+   parts:[["At home", "house", 15], ["Plans & tasks", "list", 15], ["After class", "book-open", 8]]}
 ]

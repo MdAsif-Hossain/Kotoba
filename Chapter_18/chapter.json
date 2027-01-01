@@ -1,0 +1,21 @@
+{
+  "title": "Home & schedules",
+  "icon": "house",
+  "parts": [
+    [
+      "At home",
+      "house",
+      15
+    ],
+    [
+      "Plans & tasks",
+      "list",
+      15
+    ],
+    [
+      "After class",
+      "book-open",
+      8
+    ]
+  ]
+}
