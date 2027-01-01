@@ -1,0 +1,21 @@
+{
+  "title": "Outings & invitations",
+  "icon": "calendar-days",
+  "parts": [
+    [
+      "Making plans",
+      "calendar-days",
+      34
+    ],
+    [
+      "Invitations",
+      "users-round",
+      13
+    ],
+    [
+      "Going out",
+      "map-pin",
+      13
+    ]
+  ]
+}

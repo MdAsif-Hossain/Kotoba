@@ -10,5 +10,7 @@
   {id:5, title:'Food & daily activities', icon:'coffee', cards:chapter5,
    parts:[["Meals & hobbies", "coffee", 33], ["Getting there", "map-pin", 15], ["Everyday skills", "book-open", 26]]},
   {id:6, title:'Gifts & helpful phrases', icon:'users-round', cards:chapter6,
-   parts:[["Giving gifts", "calendar-days", 25], ["Sharing skills", "book-open", 8], ["Requests", "users-round", 24]]}
+   parts:[["Giving gifts", "calendar-days", 25], ["Sharing skills", "book-open", 8], ["Requests", "users-round", 24]]},
+  {id:7, title:'Outings & invitations', icon:'calendar-days', cards:chapter7,
+   parts:[["Making plans", "calendar-days", 34], ["Invitations", "users-round", 13], ["Going out", "map-pin", 13]]}
 ]
