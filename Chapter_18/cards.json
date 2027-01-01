@@ -4,10 +4,10 @@
     "wordReading": "SNS[えすえぬえす]",
     "roma": "esu enu esu",
     "en": "social media / SNS",
-    "exampleReading": "SNS[えすえぬえす]でしゃしんをみます。",
-    "exampleRoma": "Esuenuesu de shashin o mimasu.",
+    "exampleReading": "SNS[えすえぬえす]でしゃしんをみる。",
+    "exampleRoma": "Esuenuesu de shashin o miru.",
     "translation": "I look at photos on social media.",
-    "speech": "えすえぬえすでしゃしんおみます。",
+    "speech": "えすえぬえすでしゃしんおみる。",
     "pronunciation": "えすえぬえす"
   },
   {
@@ -15,10 +15,10 @@
     "wordReading": "かれし",
     "roma": "kareshi",
     "en": "boyfriend",
-    "exampleReading": "かれしとあいます。",
-    "exampleRoma": "Kareshi to aimasu.",
+    "exampleReading": "かれしとあう。",
+    "exampleRoma": "Kareshi to au.",
     "translation": "I meet my boyfriend.",
-    "speech": "かれしとあいます。",
+    "speech": "かれしとあう。",
     "pronunciation": "かれし"
   },
   {
@@ -26,10 +26,10 @@
     "wordReading": "ジム",
     "roma": "jimu",
     "en": "gym / fitness center",
-    "exampleReading": "ジムでうんどうします。",
-    "exampleRoma": "Jimu de undōshimasu.",
+    "exampleReading": "ジムでうんどうする。",
+    "exampleRoma": "Jimu de undōsuru.",
     "translation": "I exercise at the gym.",
-    "speech": "ジムでうんどうします。",
+    "speech": "ジムでうんどうする。",
     "pronunciation": "ジム"
   },
   {
@@ -37,10 +37,10 @@
     "wordReading": "どうぶつ",
     "roma": "dōbutsu",
     "en": "animal",
-    "exampleReading": "どうぶつがすきです。",
-    "exampleRoma": "Dōbutsu ga suki desu.",
+    "exampleReading": "どうぶつがすき。",
+    "exampleRoma": "Dōbutsu ga suki.",
     "translation": "I like animals.",
-    "speech": "どうぶつがすきです。",
+    "speech": "どうぶつがすき。",
     "pronunciation": "どうぶつ"
   },
   {
@@ -48,10 +48,10 @@
     "wordReading": "デート",
     "roma": "dēto",
     "en": "date (romantic)",
-    "exampleReading": "あしたはデートです。",
-    "exampleRoma": "Ashita wa dēto desu.",
+    "exampleReading": "あしたはデートだよ。",
+    "exampleRoma": "Ashita wa dēto da yo.",
     "translation": "I have a date tomorrow.",
-    "speech": "あしたわデートです。",
+    "speech": "あしたわデートだよ。",
     "pronunciation": "デート"
   },
   {
@@ -59,10 +59,10 @@
     "wordReading": "火[ひ]",
     "roma": "hi",
     "en": "fire",
-    "exampleReading": "火[ひ]をけします。",
-    "exampleRoma": "Hi o keshimasu.",
+    "exampleReading": "火[ひ]をけす。",
+    "exampleRoma": "Hi o kesu.",
     "translation": "I put out the fire.",
-    "speech": "ひおけします。",
+    "speech": "ひおけす。",
     "pronunciation": "ひ"
   },
   {
@@ -70,10 +70,10 @@
     "wordReading": "デートします",
     "roma": "dētoshimasu",
     "en": "go on a date",
-    "exampleReading": "にちようびにデートします。",
-    "exampleRoma": "Nichiyōbi ni dētoshimasu.",
+    "exampleReading": "にちようびにデートする。",
+    "exampleRoma": "Nichiyōbi ni dētosuru.",
     "translation": "I’m going on a date on Sunday.",
-    "speech": "にちようびにデートします。",
+    "speech": "にちようびにデートする。",
     "pronunciation": "デートします",
     "dictionary": "デートする",
     "dictionaryRoma": "dētosuru"
@@ -83,10 +83,10 @@
     "wordReading": "キッチン",
     "roma": "kitchin",
     "en": "kitchen",
-    "exampleReading": "キッチンでりょうりします。",
-    "exampleRoma": "Kitchin de ryōrishimasu.",
+    "exampleReading": "キッチンでりょうりする。",
+    "exampleRoma": "Kitchin de ryōrisuru.",
     "translation": "I cook in the kitchen.",
-    "speech": "キッチンでりょうりします。",
+    "speech": "キッチンでりょうりする。",
     "pronunciation": "キッチン"
   },
   {
@@ -94,10 +94,10 @@
     "wordReading": "ごみばこ",
     "roma": "gomibako",
     "en": "trash can / garbage can",
-    "exampleReading": "ごみばこにすてます。",
-    "exampleRoma": "Gomibako ni sutemasu.",
+    "exampleReading": "ごみばこにすてる。",
+    "exampleRoma": "Gomibako ni suteru.",
     "translation": "I throw it in the trash can.",
-    "speech": "ごみばこにすてます。",
+    "speech": "ごみばこにすてる。",
     "pronunciation": "ごみばこ"
   },
   {
@@ -105,10 +105,10 @@
     "wordReading": "せんたくき",
     "roma": "sentakuki",
     "en": "washing machine",
-    "exampleReading": "せんたくきをつかいます。",
-    "exampleRoma": "Sentakuki o tsukaimasu.",
+    "exampleReading": "せんたくきをつかう。",
+    "exampleRoma": "Sentakuki o tsukau.",
     "translation": "I use the washing machine.",
-    "speech": "せんたくきおつかいます。",
+    "speech": "せんたくきおつかう。",
     "pronunciation": "せんたくき"
   },
   {
@@ -116,10 +116,10 @@
     "wordReading": "そうじき",
     "roma": "sōjiki",
     "en": "vacuum cleaner",
-    "exampleReading": "そうじきをかけます。",
-    "exampleRoma": "Sōjiki o kakemasu.",
+    "exampleReading": "そうじきをかける。",
+    "exampleRoma": "Sōjiki o kakeru.",
     "translation": "I vacuum.",
-    "speech": "そうじきおかけます。",
+    "speech": "そうじきおかける。",
     "pronunciation": "そうじき"
   },
   {
@@ -127,10 +127,10 @@
     "wordReading": "ドア",
     "roma": "doa",
     "en": "door",
-    "exampleReading": "ドアをあけます。",
-    "exampleRoma": "Doa o akemasu.",
+    "exampleReading": "ドアをあける。",
+    "exampleRoma": "Doa o akeru.",
     "translation": "I open the door.",
-    "speech": "ドアおあけます。",
+    "speech": "ドアおあける。",
     "pronunciation": "ドア"
   },
   {
@@ -138,10 +138,10 @@
     "wordReading": "ふとん",
     "roma": "futon",
     "en": "Futon (Japanese bedding)",
-    "exampleReading": "ふとんをしきます。",
-    "exampleRoma": "Futon o shikimasu.",
+    "exampleReading": "ふとんをしく。",
+    "exampleRoma": "Futon o shiku.",
     "translation": "I lay out the futon.",
-    "speech": "ふとんおしきます。",
+    "speech": "ふとんおしく。",
     "pronunciation": "ふとん"
   },
   {
@@ -149,10 +149,10 @@
     "wordReading": "ようしつ",
     "roma": "yōshitsu",
     "en": "Western-style room",
-    "exampleReading": "ここはようしつです。",
-    "exampleRoma": "Koko wa yōshitsu desu.",
+    "exampleReading": "ここはようしつだよ。",
+    "exampleRoma": "Koko wa yōshitsu da yo.",
     "translation": "This is a Western-style room.",
-    "speech": "ここわようしつです。",
+    "speech": "ここわようしつだよ。",
     "pronunciation": "ようしつ"
   },
   {
@@ -160,10 +160,10 @@
     "wordReading": "わしつ",
     "roma": "washitsu",
     "en": "Japanese-style room",
-    "exampleReading": "わしつでねます。",
-    "exampleRoma": "Washitsu de nemasu.",
+    "exampleReading": "わしつでねる。",
+    "exampleRoma": "Washitsu de neru.",
     "translation": "I sleep in a Japanese-style room.",
-    "speech": "わしつでねます。",
+    "speech": "わしつでねる。",
     "pronunciation": "わしつ"
   },
   {
@@ -171,10 +171,10 @@
     "wordReading": "かいぎ",
     "roma": "kaigi",
     "en": "meeting / conference",
-    "exampleReading": "かいぎはくじからです。",
-    "exampleRoma": "Kaigi wa kuji kara desu.",
+    "exampleReading": "かいぎはくじからだよ。",
+    "exampleRoma": "Kaigi wa kuji kara da yo.",
     "translation": "The meeting starts at nine.",
-    "speech": "かいぎわくじからです。",
+    "speech": "かいぎわくじからだよ。",
     "pronunciation": "かいぎ"
   },
   {
@@ -182,10 +182,10 @@
     "wordReading": "かちょう",
     "roma": "kachō",
     "en": "section manager",
-    "exampleReading": "かちょうにききます。",
-    "exampleRoma": "Kachō ni kikimasu.",
+    "exampleReading": "かちょうにきく。",
+    "exampleRoma": "Kachō ni kiku.",
     "translation": "I ask the section manager.",
-    "speech": "かちょうにききます。",
+    "speech": "かちょうにきく。",
     "pronunciation": "かちょう"
   },
   {
@@ -193,10 +193,10 @@
     "wordReading": "さとう",
     "roma": "satō",
     "en": "sugar",
-    "exampleReading": "こうちゃにさとうをいれます。",
-    "exampleRoma": "Kōcha ni satō o iremasu.",
+    "exampleReading": "こうちゃにさとうをいれる。",
+    "exampleRoma": "Kōcha ni satō o ireru.",
     "translation": "I put sugar in my tea.",
-    "speech": "こうちゃにさとうおいれます。",
+    "speech": "こうちゃにさとうおいれる。",
     "pronunciation": "さとう"
   },
   {
@@ -204,10 +204,10 @@
     "wordReading": "スピーチ",
     "roma": "supīchi",
     "en": "speech",
-    "exampleReading": "にほんごでスピーチをします。",
-    "exampleRoma": "Nihongo de supīchi o shimasu.",
+    "exampleReading": "にほんごでスピーチをする。",
+    "exampleRoma": "Nihongo de supīchi o suru.",
     "translation": "I give a speech in Japanese.",
-    "speech": "にほんごでスピーチおします。",
+    "speech": "にほんごでスピーチおする。",
     "pronunciation": "スピーチ"
   },
   {
@@ -215,10 +215,10 @@
     "wordReading": "手[て]まきずし",
     "roma": "temakizushi",
     "en": "hand-rolled sushi (temaki)",
-    "exampleReading": "手[て]まきずしをつくります。",
-    "exampleRoma": "Temakizushi o tsukurimasu.",
+    "exampleReading": "手[て]まきずしをつくる。",
+    "exampleRoma": "Temakizushi o tsukuru.",
     "translation": "I make hand-rolled sushi.",
-    "speech": "てまきずしおつくります。",
+    "speech": "てまきずしおつくる。",
     "pronunciation": "てまきずし"
   },
   {
@@ -226,10 +226,10 @@
     "wordReading": "おぼえます",
     "roma": "oboemasu",
     "en": "memorize / remember",
-    "exampleReading": "かんじをおぼえます。",
-    "exampleRoma": "Kanji o oboemasu.",
+    "exampleReading": "かんじをおぼえる。",
+    "exampleRoma": "Kanji o oboeru.",
     "translation": "I memorize kanji.",
-    "speech": "かんじおおぼえます。",
+    "speech": "かんじおおぼえる。",
     "pronunciation": "おぼえます",
     "dictionary": "おぼえる",
     "dictionaryRoma": "oboeru"
@@ -239,10 +239,10 @@
     "wordReading": "かたづけます",
     "roma": "katazukemasu",
     "en": "tidy up / put away",
-    "exampleReading": "へやをかたづけます。",
-    "exampleRoma": "Heya o katazukemasu.",
+    "exampleReading": "へやをかたづける。",
+    "exampleRoma": "Heya o katazukeru.",
     "translation": "I tidy my room.",
-    "speech": "へやおかたづけます。",
+    "speech": "へやおかたづける。",
     "pronunciation": "かたづけます",
     "dictionary": "かたづける",
     "dictionaryRoma": "katazukeru"
@@ -252,10 +252,10 @@
     "wordReading": "がんばります",
     "roma": "ganbarimasu",
     "en": "do one's best / try hard",
-    "exampleReading": "あしたもがんばります。",
-    "exampleRoma": "Ashita mo ganbarimasu.",
+    "exampleReading": "あしたもがんばる。",
+    "exampleRoma": "Ashita mo ganbaru.",
     "translation": "I’ll do my best again tomorrow.",
-    "speech": "あしたもがんばります。",
+    "speech": "あしたもがんばる。",
     "pronunciation": "がんばります",
     "dictionary": "がんばる",
     "dictionaryRoma": "ganbaru"
@@ -265,10 +265,10 @@
     "wordReading": "じぶんで",
     "roma": "jibun de",
     "en": "by oneself",
-    "exampleReading": "じぶんでつくります。",
-    "exampleRoma": "Jibunde tsukurimasu.",
+    "exampleReading": "じぶんでつくる。",
+    "exampleRoma": "Jibunde tsukuru.",
     "translation": "I make it myself.",
-    "speech": "じぶんでつくります。",
+    "speech": "じぶんでつくる。",
     "pronunciation": "じぶんで"
   },
   {
@@ -276,10 +276,10 @@
     "wordReading": "そろそろ",
     "roma": "sorosoro",
     "en": "soon / it's about time to",
-    "exampleReading": "そろそろかえります。",
-    "exampleRoma": "Sorosoro kaerimasu.",
+    "exampleReading": "そろそろかえる。",
+    "exampleRoma": "Sorosoro kaeru.",
     "translation": "It’s about time I went home.",
-    "speech": "そろそろかえります。",
+    "speech": "そろそろかえる。",
     "pronunciation": "そろそろ"
   },
   {
@@ -287,10 +287,10 @@
     "wordReading": "もっと",
     "roma": "motto",
     "en": "more",
-    "exampleReading": "もっとゆっくりはなしてください。",
-    "exampleRoma": "Motto yukkuri hanashite kudasai.",
-    "translation": "Please speak more slowly.",
-    "speech": "もっとゆっくりはなしてください。",
+    "exampleReading": "もっとゆっくりはなして。",
+    "exampleRoma": "Motto yukkuri hanashite.",
+    "translation": "Speak a little more slowly.",
+    "speech": "もっとゆっくりはなして。",
     "pronunciation": "もっと"
   },
   {
@@ -298,10 +298,10 @@
     "wordReading": "いただきます",
     "roma": "itadakimasu",
     "en": "gratitude expressed before eating",
-    "exampleReading": "いただきます。",
-    "exampleRoma": "Itadakimasu.",
-    "translation": "Thank you for the meal!",
-    "speech": "いただきます。",
+    "exampleReading": "じゃあ、いただきます！",
+    "exampleRoma": "Jā, itadakimasu!",
+    "translation": "Okay, let’s eat!",
+    "speech": "じゃあ、いただきます！",
     "pronunciation": "いただきます"
   },
   {
@@ -309,10 +309,10 @@
     "wordReading": "～か月[げつ]",
     "roma": "～kagetsu",
     "en": "... month(s) (duration)",
-    "exampleReading": "にかげつにほんにいました。",
-    "exampleRoma": "Nikagetsu nihon ni imashita.",
+    "exampleReading": "にかげつにほんにいた。",
+    "exampleRoma": "Nikagetsu nihon ni ita.",
     "translation": "I was in Japan for two months.",
-    "speech": "にかげつにほんにいました。",
+    "speech": "にかげつにほんにいた。",
     "pronunciation": "かげつ"
   },
   {
@@ -320,10 +320,10 @@
     "wordReading": "～番目[ばんめ]",
     "roma": "～banme",
     "en": "...th (ordinal number suffix)",
-    "exampleReading": "にばんめのへやです。",
-    "exampleRoma": "Nibanme no heya desu.",
+    "exampleReading": "にばんめのへやだよ。",
+    "exampleRoma": "Nibanme no heya da yo.",
     "translation": "It’s the second room.",
-    "speech": "にばんめのへやです。",
+    "speech": "にばんめのへやだよ。",
     "pronunciation": "ばんめ"
   },
   {
@@ -331,10 +331,10 @@
     "wordReading": "～まえ",
     "roma": "～mae",
     "en": "... ago / before ...",
-    "exampleReading": "さんねんまえにきました。",
-    "exampleRoma": "Sannen mae ni kimashita.",
+    "exampleReading": "さんねんまえにきた。",
+    "exampleRoma": "Sannen mae ni kita.",
     "translation": "I came three years ago.",
-    "speech": "さんねんまえにきました。",
+    "speech": "さんねんまえにきた。",
     "pronunciation": "まえ"
   },
   {
@@ -342,10 +342,10 @@
     "wordReading": "かたづけ",
     "roma": "katazuke",
     "en": "tidying up / cleaning",
-    "exampleReading": "へやのかたづけをします。",
-    "exampleRoma": "Heya no katazuke o shimasu.",
+    "exampleReading": "へやのかたづけをする。",
+    "exampleRoma": "Heya no katazuke o suru.",
     "translation": "I do some tidying in my room.",
-    "speech": "へやのかたづけおします。",
+    "speech": "へやのかたづけおする。",
     "pronunciation": "かたづけ"
   },
   {
@@ -353,10 +353,10 @@
     "wordReading": "じゅぎょう",
     "roma": "jugyō",
     "en": "class / lesson",
-    "exampleReading": "じゅぎょうがおわりました。",
-    "exampleRoma": "Jugyō ga owarimashita.",
+    "exampleReading": "じゅぎょうがおわった。",
+    "exampleRoma": "Jugyō ga owatta.",
     "translation": "The lesson ended.",
-    "speech": "じゅぎょうがおわりました。",
+    "speech": "じゅぎょうがおわった。",
     "pronunciation": "じゅぎょう"
   },
   {
@@ -364,10 +364,10 @@
     "wordReading": "ボウリング",
     "roma": "bōringu",
     "en": "bowling",
-    "exampleReading": "ボウリングをします。",
-    "exampleRoma": "Bōringu o shimasu.",
+    "exampleReading": "ボウリングをする。",
+    "exampleRoma": "Bōringu o suru.",
     "translation": "I go bowling.",
-    "speech": "ボウリングおします。",
+    "speech": "ボウリングおする。",
     "pronunciation": "ボウリング"
   },
   {
@@ -375,10 +375,10 @@
     "wordReading": "もえない ごみ",
     "roma": "moenai gomi",
     "en": "non-burnable trash",
-    "exampleReading": "これはもえないごみです。",
-    "exampleRoma": "Kore wa moenai gomi desu.",
+    "exampleReading": "これはもえないごみだよ。",
+    "exampleRoma": "Kore wa moenai gomi da yo.",
     "translation": "This is non-burnable trash.",
-    "speech": "これわもえないごみです。",
+    "speech": "これわもえないごみだよ。",
     "pronunciation": "もえないごみ"
   },
   {
@@ -386,10 +386,10 @@
     "wordReading": "もえる ごみ",
     "roma": "moeru gomi",
     "en": "burnable trash",
-    "exampleReading": "これはもえるごみです。",
-    "exampleRoma": "Kore wa moeru gomi desu.",
+    "exampleReading": "これはもえるごみだよ。",
+    "exampleRoma": "Kore wa moeru gomi da yo.",
     "translation": "This is burnable trash.",
-    "speech": "これわもえるごみです。",
+    "speech": "これわもえるごみだよ。",
     "pronunciation": "もえるごみ"
   },
   {
@@ -397,10 +397,10 @@
     "wordReading": "わすれもの",
     "roma": "wasuremono",
     "en": "forgotten thing",
-    "exampleReading": "わすれものはありませんか？",
-    "exampleRoma": "Wasuremono wa arimasen ka?",
+    "exampleReading": "わすれものはない？",
+    "exampleRoma": "Wasuremono wa nai?",
     "translation": "Have you left anything behind?",
-    "speech": "わすれものわありませんか？",
+    "speech": "わすれものわない？",
     "pronunciation": "わすれもの"
   },
   {
@@ -408,10 +408,10 @@
     "wordReading": "もえます",
     "roma": "moemasu",
     "en": "burn / be burnable",
-    "exampleReading": "かみはよくもえます。",
-    "exampleRoma": "Kami wa yoku moemasu.",
+    "exampleReading": "かみはよくもえる。",
+    "exampleRoma": "Kami wa yoku moeru.",
     "translation": "Paper burns easily.",
-    "speech": "かみわよくもえます。",
+    "speech": "かみわよくもえる。",
     "pronunciation": "もえます",
     "dictionary": "もえる",
     "dictionaryRoma": "moeru"
@@ -421,10 +421,10 @@
     "wordReading": "～あとで",
     "roma": "～ato de",
     "en": "after ...",
-    "exampleReading": "じゅぎょうのあとであいましょう。",
-    "exampleRoma": "Jugyō no ato de aimashō.",
+    "exampleReading": "じゅぎょうのあとであおう。",
+    "exampleRoma": "Jugyō no ato de aō.",
     "translation": "Let’s meet after class.",
-    "speech": "じゅぎょうのあとであいましょう。",
+    "speech": "じゅぎょうのあとであおう。",
     "pronunciation": "あとで"
   }
 ]
