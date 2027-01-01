@@ -1,0 +1,21 @@
+{
+  "title": "Skills & services",
+  "icon": "store",
+  "parts": [
+    [
+      "Things I can do",
+      "book-open",
+      23
+    ],
+    [
+      "Hobbies",
+      "users-round",
+      4
+    ],
+    [
+      "Using services",
+      "store",
+      25
+    ]
+  ]
+}

@@ -7,7 +7,7 @@ import soundfile as sf
 import pyopenjtalk as j
 
 def kana(text):
-    return re.sub(r'[一-龯]+\[([ぁ-ん・]+)\]',r'\1',text)
+    return re.sub(r'(?:[一-龯]+|ATM|QRコード|Tシャツ)\[([ぁ-ん・ー]+)\]',r'\1',text)
 
 @lru_cache(maxsize=384)
 def speak(text,speed):

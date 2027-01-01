@@ -18,5 +18,7 @@
   {id:9, title:'Preferences & positions', icon:'users-round', cards:chapter9,
    parts:[["Likes & skills", "users-round", 41], ["Choosing items", "shopping-bag", 23], ["Where things are", "map-pin", 9]]},
   {id:10, title:'Comparing things', icon:'layers', cards:chapter10,
-   parts:[["Animals & traits", "user-round", 19], ["Comparisons", "layers", 11], ["Favorites", "cloud-sun", 21]]}
+   parts:[["Animals & traits", "user-round", 19], ["Comparisons", "layers", 11], ["Favorites", "cloud-sun", 21]]},
+  {id:11, title:'Skills & services', icon:'store', cards:chapter11,
+   parts:[["Things I can do", "book-open", 23], ["Hobbies", "users-round", 4], ["Using services", "store", 25]]}
 ]

@@ -1,4 +1,4 @@
-﻿function home(){
+function home(){
   const last=chapters.find(c=>c.id===state.last)||chapters[0]
   const recent=state.progress[last.id]
   const cards=chapters.flatMap(c=>c.cards)
@@ -35,7 +35,7 @@ function choosePart(id){
   const c=chapters.find(c=>c.id===id)
   show('Chapter '+id+' · Quiz','<p class="muted">Choose a full quiz or practice five words, starting with ones you haven’t marked as known.</p>'+c.parts.map(([name,img,count],i)=>{
     const score=state.progress[id]?.scores[i]
-    return `<div class="quiz-row">${button('begin:'+id+'-'+i,icon(img)+`<span>Part ${i+1} · ${name}<small>${count} questions${score==null?'':' · Last score '+score+'/'+count}</small></span>`+icon('chevron-right'),'entry')}${button('quick:'+id+'-'+i,'Quick 5','outline','Practice five words from part '+(i+1))}</div>`
+    return `<div class="quiz-row">${button('begin:'+id+'-'+i,icon(img)+`<span>Part ${i+1} · ${name}<small>${count} questions${score==null?'':' · Last score '+score+'/'+count}</small></span>`+icon('chevron-right'),'entry')}${count>5?button('quick:'+id+'-'+i,'Quick 5','outline','Practice five words from part '+(i+1)):''}</div>`
   }).join(''))
 }
 function manage(){

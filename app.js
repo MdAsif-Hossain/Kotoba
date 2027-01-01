@@ -125,7 +125,7 @@ function render(){
     <div aria-live="polite">${!w?results():study(w)+(quiz?answers(w):lesson(w))}</div>`
 }
 function withReadings(text){
-  return text.replace(/(\[[ぁ-ん・]+\])/g,'<span class="kana">$1</span>')
+  return text.replace(/(\[[ぁ-ん・ー]+\])/g,'<span class="kana">$1</span>')
 }
 function flashcard(w,japanese){
   return `<button class="flashcard" data-action="flip" aria-pressed="${quiz.flipped}">
