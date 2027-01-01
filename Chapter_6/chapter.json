@@ -1,0 +1,21 @@
+{
+  "title": "Gifts & helpful phrases",
+  "icon": "users-round",
+  "parts": [
+    [
+      "Giving gifts",
+      "calendar-days",
+      25
+    ],
+    [
+      "Sharing skills",
+      "book-open",
+      8
+    ],
+    [
+      "Requests",
+      "users-round",
+      24
+    ]
+  ]
+}

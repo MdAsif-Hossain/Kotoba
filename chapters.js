@@ -8,5 +8,7 @@
   {id:4, title:'Routines & travel', icon:'map-pin', cards:chapter4,
    parts:[["Daily life", "clock", 20], ["Getting around", "map-pin", 16], ["Time & cost", "calendar-days", 18]]},
   {id:5, title:'Food & daily activities', icon:'coffee', cards:chapter5,
-   parts:[["Meals & hobbies", "coffee", 33], ["Getting there", "map-pin", 15], ["Everyday skills", "book-open", 26]]}
+   parts:[["Meals & hobbies", "coffee", 33], ["Getting there", "map-pin", 15], ["Everyday skills", "book-open", 26]]},
+  {id:6, title:'Gifts & helpful phrases', icon:'users-round', cards:chapter6,
+   parts:[["Giving gifts", "calendar-days", 25], ["Sharing skills", "book-open", 8], ["Requests", "users-round", 24]]}
 ]
