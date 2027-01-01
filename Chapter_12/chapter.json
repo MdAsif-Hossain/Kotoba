@@ -1,0 +1,21 @@
+{
+  "title": "Groceries & daily life",
+  "icon": "shopping-bag",
+  "parts": [
+    [
+      "Groceries",
+      "shopping-bag",
+      21
+    ],
+    [
+      "Getting ready",
+      "check",
+      8
+    ],
+    [
+      "Home & moves",
+      "house",
+      12
+    ]
+  ]
+}

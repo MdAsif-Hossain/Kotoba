@@ -20,5 +20,7 @@
   {id:10, title:'Comparing things', icon:'layers', cards:chapter10,
    parts:[["Animals & traits", "user-round", 19], ["Comparisons", "layers", 11], ["Favorites", "cloud-sun", 21]]},
   {id:11, title:'Skills & services', icon:'store', cards:chapter11,
-   parts:[["Things I can do", "book-open", 23], ["Hobbies", "users-round", 4], ["Using services", "store", 25]]}
+   parts:[["Things I can do", "book-open", 23], ["Hobbies", "users-round", 4], ["Using services", "store", 25]]},
+  {id:12, title:'Groceries & daily life', icon:'shopping-bag', cards:chapter12,
+   parts:[["Groceries", "shopping-bag", 21], ["Getting ready", "check", 8], ["Home & moves", "house", 12]]}
 ]
