@@ -64,42 +64,65 @@ function prepareQuestion(){
   const distractors=shuffle([...new Map(candidates.map(x=>[x.en,x])).values()])
   quiz.options=shuffle([w,...distractors.slice(0,3)])
 }
-function stop(){
+let frame
+function stop(keepGroups=false){
   audio.pause()
   cancelAnimationFrame(frame)
-  $('.spelling')?.remove()
+  audio.ontimeupdate=null
+  $('.speaking')?.classList.remove('speaking')
+  if(!keepGroups)$('.spelling')?.remove()
   $('.playing')?.classList.remove('playing')
 }
-let frame
-audio.onended=stop
-function spell(w){
-  const display=document.createElement('div')
-  display.className='spelling'
-  display.lang='ja'
-  display.innerHTML=w.units.map(unit=>'<span>'+unit+'</span>').join('')
-  $('.play').after(display)
+audio.onended=()=>stop(true)
+function spell(w,index){
+  let display=$('.spelling')
+  if(!display){
+    display=document.createElement('div')
+    display.className='spelling'
+    display.setAttribute('role','group')
+    display.setAttribute('aria-label','Replay a sound')
+    w.units.forEach((unit,i)=>{
+      const key=document.createElement('button')
+      key.type='button'
+      key.dataset.action='sound:'+i
+      key.lang='ja'
+      key.textContent=unit
+      key.title='Replay '+unit
+      display.append(key)
+    })
+    $('.play').after(display)
+  }
+  const single=index!==undefined
+  if(single)audio.currentTime=w.ends[index-1] || 0
   function highlight(){
-    const active=w.ends.findIndex(end=>audio.currentTime<end)
+    // End inside the silent gap, including when animation frames are throttled.
+    if(single && audio.currentTime>=w.ends[index]-.06){
+      stop(true)
+      return
+    }
+    const active=single?index:w.ends.findIndex(end=>audio.currentTime<end)
     Array.from(display.children).forEach((el,i)=>el.classList.toggle('speaking',active===i))
+    cancelAnimationFrame(frame)
     frame=requestAnimationFrame(highlight)
   }
+  audio.ontimeupdate=highlight
   highlight()
 }
-function play(type,control){
-  stop()
+function play(type,control,index){
+  stop(index!==undefined)
   const file=word().id+'-'+type+'.mp3'
   const speed=type==='spell'?state.spellSpeed:state.listenSpeed
   const rate=speed/(word().nativeSpeed?.[type] || 1)
   audio.defaultPlaybackRate=rate
-  audio.src=chapter.audio?.[file] || 'audio/'+file
+  if(index===undefined)audio.src=chapter.audio?.[file] || 'audio/'+file+(type==='spell'?'?v=nemo1':'')
   audio.playbackRate=rate
   audio.preservesPitch=true
   control.classList.add('playing')
-  if(type==='spell')spell(word())
+  if(type==='spell')spell(word(),index)
   audio.play().catch(e=>{
     if(e.name!=='AbortError'){
       stop()
-      show('Audio unavailable','Please check that the audio folder is next to index.html.')
+      show('Audio unavailable','Please reload the page and try again.')
     }
   })
 }
@@ -220,6 +243,7 @@ document.addEventListener('click',e=>{
       break
     }
     case 'play':return play(arg,control)
+    case 'sound':return play('spell',control,+arg)
     case 'saved':return list(true)
     case 'list':return list(false)
     case 'close':return dialog.close()
@@ -228,7 +252,7 @@ document.addEventListener('click',e=>{
         `<label class="switch">${label}<select name="${k}">${[0.5,0.6,0.65,0.7,0.75,0.8,0.9,1].map(rate=>
           `<option value="${rate}" ${state[k]===rate?'selected':''}>${rate}×</option>`).join('')}</select></label>`).join('')+
       [['romaji','Show romaji in Learn and lists'],['examples','Show example sentences']].map(([k,label])=>`<label class="switch">${label}<input type="checkbox" name="${k}" ${state[k]?'checked':''}></label>`).join('')+
-      '<p class="muted">Progress and saved words stay in this browser. Spell out plays the kana in small sound groups.</p><p class="muted">Voice generated with Open JTalk and <a href="assets/voice-license.txt" target="_blank">Mei · MMDAgent Project Team</a>.</p>')
+      '<p class="muted">Progress and saved words stay in this browser. After Spell out, tap any kana group to hear it again.</p><p class="muted">Spell out uses <a href="https://voicevox.hiroshiba.jp/nemo/term/" target="_blank" rel="noopener noreferrer">VOICEVOX Nemo</a>. Listen and examples use Open JTalk and <a href="assets/voice-license.txt" target="_blank">Mei · MMDAgent Project Team</a>.</p>')
     case 'open':{
       selectChapter(chapters.find(c=>c.cards.some(w=>w.id===+arg)).id)
       const w=chapter.cards.find(x=>x.id===+arg)
@@ -270,7 +294,7 @@ dialog.addEventListener('change',e=>{
   render()
 })
 document.addEventListener('keydown',e=>{
-  if(!chapter||dialog.open||e.altKey||e.ctrlKey||e.metaKey||e.target.closest('.flashcard')&&e.key==='Enter')return
+  if(!chapter||dialog.open||e.altKey||e.ctrlKey||e.metaKey||e.target.closest('.flashcard, .spelling, .play')&&e.key==='Enter')return
   const action=quiz?(e.key==='Enter'?'continue':Number(e.key)>0?'answer:'+(Number(e.key)-1):null):({ArrowLeft:'prev',ArrowRight:'next'})[e.key]
   const control=action && $('[data-action="'+action+'"]')
   if(control){e.preventDefault();control.click()}

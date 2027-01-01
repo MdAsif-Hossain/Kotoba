@@ -14,9 +14,9 @@ const words = [
       "し"
     ],
     "ends": [
-      0.716,
-      1.466,
-      2.171
+      0.6004,
+      1.1109,
+      1.6033
     ],
     "exampleRoma": "Watashi wa gakusei desu.",
     "exampleReading": "わたしは学生[がくせい]です。",
@@ -42,9 +42,9 @@ const words = [
       "た"
     ],
     "ends": [
-      0.657,
-      1.375,
-      2.125
+      0.5391,
+      1.1418,
+      1.5292
     ],
     "exampleRoma": "Anata wa sensei desu ka?",
     "exampleReading": "あなたは先生[せんせい]ですか。",
@@ -70,9 +70,9 @@ const words = [
       "に"
     ],
     "ends": [
-      0.648,
-      1.285,
-      1.883
+      0.5599,
+      1.1058,
+      1.5591
     ],
     "exampleRoma": "Okuni wa dochira desu ka?",
     "exampleReading": "お国[くに]はどちらですか。",
@@ -99,10 +99,10 @@ const words = [
       "え"
     ],
     "ends": [
-      0.648,
-      1.366,
-      2.084,
-      2.758
+      0.5599,
+      1.1586,
+      1.7695,
+      2.2118
     ],
     "exampleRoma": "Onamae wa nan desu ka?",
     "exampleReading": "お名前[なまえ]は何[なん]ですか。",
@@ -128,9 +128,9 @@ const words = [
       "しゃ"
     ],
     "ends": [
-      0.724,
-      1.257,
-      2.082
+      0.5571,
+      1.1098,
+      1.5963
     ],
     "exampleRoma": "Kaisha ni ikimasu.",
     "exampleReading": "会社[かいしゃ]に行[い]きます。",
@@ -152,13 +152,11 @@ const words = [
     "translation": "The school is here.",
     "units": [
       "がっ",
-      "こ",
-      "う"
+      "こう"
     ],
     "ends": [
-      0.597,
-      1.318,
-      1.877
+      0.6453,
+      1.2382
     ],
     "exampleRoma": "Gakkō wa koko desu.",
     "exampleReading": "学校[がっこう]はここです。",
@@ -179,16 +177,14 @@ const words = [
     "example": "コンビニで水を買います。",
     "translation": "I buy water at the convenience store.",
     "units": [
-      "コ",
-      "ン",
+      "コン",
       "ビ",
       "ニ"
     ],
     "ends": [
-      0.721,
-      1.196,
-      1.765,
-      2.362
+      0.7499,
+      1.3631,
+      1.8164
     ],
     "exampleRoma": "Konbini de mizu o kaimasu.",
     "exampleReading": "コンビニで水[みず]を買[か]います。",
@@ -214,9 +210,9 @@ const words = [
       "ス"
     ],
     "ends": [
-      0.967,
-      1.535,
-      2.229
+      0.778,
+      1.3912,
+      1.9079
     ],
     "exampleRoma": "Sābisu ga ii desu.",
     "exampleReading": "サービスがいいです。",
@@ -242,9 +238,9 @@ const words = [
       "と"
     ],
     "ends": [
-      0.705,
-      1.408,
-      2.131
+      0.6068,
+      1.2189,
+      1.6211
     ],
     "exampleRoma": "Kyō wa shigoto desu.",
     "exampleReading": "今日[きょう]はしごとです。",
@@ -266,13 +262,11 @@ const words = [
     "translation": "I’m an employee of this company.",
     "units": [
       "しゃ",
-      "い",
-      "ん"
+      "いん"
     ],
     "ends": [
-      0.825,
-      1.359,
-      1.834
+      0.6012,
+      1.2552
     ],
     "exampleRoma": "Kono kaisha no shain desu.",
     "exampleReading": "この会社[かいしゃ]の社員[しゃいん]です。",
@@ -299,10 +293,10 @@ const words = [
       "く"
     ],
     "ends": [
-      0.697,
-      1.231,
-      1.933,
-      2.57
+      0.6076,
+      1.1569,
+      1.7924,
+      2.2174
     ],
     "exampleRoma": "Daigaku de benkyō shimasu.",
     "exampleReading": "大学[だいがく]で勉強[べんきょう]します。",
@@ -323,16 +317,12 @@ const words = [
     "example": "店員に聞きます。",
     "translation": "I’ll ask the shop assistant.",
     "units": [
-      "て",
-      "ん",
-      "い",
-      "ん"
+      "てん",
+      "いん"
     ],
     "ends": [
-      0.715,
-      1.19,
-      1.724,
-      2.199
+      0.7256,
+      1.3796
     ],
     "exampleRoma": "Ten'in ni kikimasu.",
     "exampleReading": "店員[てんいん]に聞[き]きます。",
@@ -353,16 +343,12 @@ const words = [
     "example": "びょういんに行きます。",
     "translation": "I’m going to the hospital.",
     "units": [
-      "びょ",
-      "う",
-      "い",
-      "ん"
+      "びょう",
+      "いん"
     ],
     "ends": [
-      0.698,
-      1.257,
-      1.791,
-      2.266
+      0.7664,
+      1.4204
     ],
     "exampleRoma": "Byōin ni ikimasu.",
     "exampleReading": "びょういんに行[い]きます。",
@@ -384,15 +370,13 @@ const words = [
     "translation": "I study Japanese.",
     "units": [
       "に",
-      "ほ",
-      "ん",
+      "ほん",
       "ご"
     ],
     "ends": [
-      0.598,
-      1.336,
-      1.812,
-      2.515
+      0.5701,
+      1.3843,
+      1.8795
     ],
     "exampleRoma": "Nihongo o benkyō shimasu.",
     "exampleReading": "日本語[にほんご]を勉強[べんきょう]します。",
@@ -413,20 +397,18 @@ const words = [
     "example": "インドネシアから来ました。",
     "translation": "I came from Indonesia.",
     "units": [
-      "イ",
-      "ン",
+      "イン",
       "ド",
       "ネ",
       "シ",
       "ア"
     ],
     "ends": [
-      0.534,
-      1.009,
-      1.711,
-      2.43,
-      3.135,
-      3.793
+      0.7719,
+      1.3678,
+      2.0139,
+      2.6396,
+      3.0598
     ],
     "exampleRoma": "Indoneshia kara kimashita.",
     "exampleReading": "インドネシアから来[き]ました。",
@@ -449,14 +431,12 @@ const words = [
     "units": [
       "フィ",
       "リ",
-      "ピ",
-      "ン"
+      "ピン"
     ],
     "ends": [
-      0.625,
-      1.216,
-      1.802,
-      2.277
+      0.6004,
+      1.1919,
+      1.8396
     ],
     "exampleRoma": "Firipin ni ikimasu.",
     "exampleReading": "フィリピンに行[い]きます。",
@@ -477,14 +457,12 @@ const words = [
     "example": "どうぞ、こちらへ。",
     "translation": "This way, please.",
     "units": [
-      "ど",
-      "う",
+      "どう",
       "ぞ"
     ],
     "ends": [
-      0.701,
-      1.261,
-      2.015
+      0.7674,
+      1.2368
     ],
     "exampleRoma": "Dōzo, kochira e.",
     "exampleReading": "どうぞ、こちらへ。",
@@ -511,10 +489,10 @@ const words = [
       "く"
     ],
     "ends": [
-      0.722,
-      1.436,
-      2.141,
-      2.778
+      0.5941,
+      1.1842,
+      1.8078,
+      2.2327
     ],
     "exampleRoma": "Dōzo yoroshiku.",
     "exampleReading": "どうぞよろしく。",
@@ -544,13 +522,13 @@ const words = [
       "す"
     ],
     "ends": [
-      0.648,
-      1.368,
-      2.07,
-      2.603,
-      3.309,
-      4.027,
-      4.721
+      0.5599,
+      1.1871,
+      1.8139,
+      2.3747,
+      2.9982,
+      3.6134,
+      4.1301
     ],
     "exampleRoma": "Mizu o onegaishimasu.",
     "exampleReading": "水[みず]をおねがいします。",
@@ -575,8 +553,8 @@ const words = [
       "す"
     ],
     "ends": [
-      0.61,
-      1.304
+      0.6167,
+      1.1226
     ],
     "exampleRoma": "Gakusei desu.",
     "exampleReading": "学生[がくせい]です。",
@@ -602,9 +580,9 @@ const words = [
       "か"
     ],
     "ends": [
-      0.61,
-      1.304,
-      2.027
+      0.6167,
+      1.2492,
+      1.6886
     ],
     "exampleRoma": "Gakusei desu ka?",
     "exampleReading": "学生[がくせい]ですか。",
@@ -629,16 +607,14 @@ const words = [
       "あ",
       "り",
       "ま",
-      "せ",
-      "ん"
+      "せん"
     ],
     "ends": [
-      0.751,
-      1.408,
-      2.0,
-      2.718,
-      3.542,
-      4.018
+      0.5574,
+      1.0939,
+      1.6945,
+      2.3075,
+      3.0378
     ],
     "exampleRoma": "Sensei ja arimasen.",
     "exampleReading": "先生[せんせい]じゃありません。",
@@ -663,8 +639,8 @@ const words = [
       "い"
     ],
     "ends": [
-      0.76,
-      1.293
+      0.6197,
+      1.0431
     ],
     "exampleRoma": "Hai, sō desu.",
     "exampleReading": "はい、そうです。",
@@ -685,14 +661,12 @@ const words = [
     "example": "いいえ、ちがいます。",
     "translation": "No, that’s incorrect.",
     "units": [
-      "い",
-      "い",
+      "いい",
       "え"
     ],
     "ends": [
-      0.534,
-      1.067,
-      1.741
+      0.7175,
+      1.1508
     ],
     "exampleRoma": "Iie, chigaimasu.",
     "exampleReading": "いいえ、ちがいます。",
@@ -713,18 +687,16 @@ const words = [
     "example": "先生、こんにちは。",
     "translation": "Hello, teacher.",
     "units": [
-      "こ",
-      "ん",
+      "こん",
       "に",
       "ち",
       "は"
     ],
     "ends": [
-      0.721,
-      1.196,
-      1.794,
-      2.449,
-      3.208
+      0.7499,
+      1.3189,
+      1.931,
+      2.4166
     ],
     "exampleRoma": "Sensei, konnichiwa.",
     "exampleReading": "先生[せんせい]、こんにちは。",
@@ -753,12 +725,12 @@ const words = [
       "て"
     ],
     "ends": [
-      0.76,
-      1.377,
-      2.096,
-      2.814,
-      3.52,
-      4.234
+      0.6197,
+      1.1994,
+      1.8359,
+      2.4451,
+      3.0721,
+      3.4667
     ],
     "exampleRoma": "Hajimemashite, Ari desu.",
     "exampleReading": "はじめまして、アリです。",
@@ -779,18 +751,16 @@ const words = [
     "example": "ああ、そうですか。",
     "translation": "Oh, I see.",
     "units": [
-      "そ",
-      "う",
+      "そう",
       "で",
       "す",
       "か"
     ],
     "ends": [
-      0.802,
-      1.361,
-      1.971,
-      2.665,
-      3.388
+      0.7953,
+      1.4108,
+      2.0581,
+      2.4975
     ],
     "exampleRoma": "Ā, sō desu ka.",
     "exampleReading": "ああ、そうですか。",
@@ -816,9 +786,9 @@ const words = [
       "ら"
     ],
     "ends": [
-      0.701,
-      1.356,
-      2.069
+      0.5991,
+      1.1977,
+      1.653
     ],
     "exampleRoma": "Gakkō wa dochira desu ka?",
     "exampleReading": "学校[がっこう]はどちらですか。",
@@ -839,12 +809,10 @@ const words = [
     "example": "田中さんですか。",
     "translation": "Are you Mr. Tanaka?",
     "units": [
-      "さ",
-      "ん"
+      "さん"
     ],
     "ends": [
-      0.826,
-      1.302
+      0.691
     ],
     "exampleRoma": "Tanaka-san desu ka?",
     "exampleReading": "田中[たなか]さんですか。",
@@ -871,10 +839,10 @@ const words = [
       "カ"
     ],
     "ends": [
-      0.657,
-      1.377,
-      1.968,
-      2.692
+      0.5391,
+      1.164,
+      1.7688,
+      2.2082
     ],
     "exampleRoma": "Amerika kara kimashita.",
     "exampleReading": "アメリカから来[き]ました。",
@@ -895,16 +863,14 @@ const words = [
     "example": "韓国に行きます。",
     "translation": "I’m going to South Korea.",
     "units": [
-      "か",
-      "ん",
+      "かん",
       "こ",
       "く"
     ],
     "ends": [
-      0.724,
-      1.199,
-      1.92,
-      2.557
+      0.7565,
+      1.3082,
+      1.7331
     ],
     "exampleRoma": "Kankoku ni ikimasu.",
     "exampleReading": "韓国[かんこく]に行[い]きます。",
@@ -925,16 +891,14 @@ const words = [
     "example": "中国は広いです。",
     "translation": "China is vast.",
     "units": [
-      "ちゅ",
-      "う",
+      "ちゅう",
       "ご",
       "く"
     ],
     "ends": [
-      0.657,
-      1.216,
-      1.919,
-      2.556
+      0.7806,
+      1.3928,
+      1.8177
     ],
     "exampleRoma": "Chūgoku wa hiroi desu.",
     "exampleReading": "中国[ちゅうごく]は広[ひ]いです。",
@@ -956,13 +920,11 @@ const words = [
     "translation": "I live in Japan.",
     "units": [
       "に",
-      "ほ",
-      "ん"
+      "ほん"
     ],
     "ends": [
-      0.598,
-      1.336,
-      1.812
+      0.5701,
+      1.2637
     ],
     "exampleRoma": "Nihon ni sunde imasu.",
     "exampleReading": "日本[にほん]に住[す]んでいます。",
@@ -988,9 +950,9 @@ const words = [
       "ル"
     ],
     "ends": [
-      0.719,
-      1.581,
-      2.198
+      0.6328,
+      1.3435,
+      1.8365
     ],
     "exampleRoma": "Nepāru kara kimashita.",
     "exampleReading": "ネパールから来[き]ました。",
@@ -1011,20 +973,18 @@ const words = [
     "example": "バングラデシュの学生です。",
     "translation": "I’m a student from Bangladesh.",
     "units": [
-      "バ",
-      "ン",
+      "バン",
       "グ",
       "ラ",
       "デ",
       "シュ"
     ],
     "ends": [
-      0.692,
-      1.167,
-      1.774,
-      2.486,
-      3.096,
-      3.802
+      0.8061,
+      1.4194,
+      2.0027,
+      2.6388,
+      3.1538
     ],
     "exampleRoma": "Banguradeshu no gakusei desu.",
     "exampleReading": "バングラデシュの学生[がくせい]です。",
@@ -1051,10 +1011,10 @@ const words = [
       "ル"
     ],
     "ends": [
-      0.597,
-      1.31,
-      1.927,
-      2.544
+      0.6082,
+      1.1792,
+      1.7786,
+      2.2716
     ],
     "exampleRoma": "Burajiru ni ikimasu.",
     "exampleReading": "ブラジルに行[い]きます。",
@@ -1081,10 +1041,10 @@ const words = [
       "ム"
     ],
     "ends": [
-      0.698,
-      1.421,
-      2.138,
-      2.742
+      0.6251,
+      1.1465,
+      1.7628,
+      2.2396
     ],
     "exampleRoma": "Betonamu no ryōri ga suki desu.",
     "exampleReading": "ベトナムの料理[りょうり]が好[す]きです。",
@@ -1109,8 +1069,8 @@ const words = [
       "しゃ"
     ],
     "ends": [
-      0.534,
-      1.359
+      0.5503,
+      1.0266
     ],
     "exampleRoma": "Chichi wa isha desu.",
     "exampleReading": "父[ちち]はいしゃです。",
@@ -1137,10 +1097,10 @@ const words = [
       "し"
     ],
     "ends": [
-      0.724,
-      1.257,
-      1.96,
-      2.665
+      0.5571,
+      1.1064,
+      1.7325,
+      2.225
     ],
     "exampleRoma": "Haha wa kaigoshi desu.",
     "exampleReading": "母[はは]はかいごしです。",
@@ -1164,15 +1124,13 @@ const words = [
       "か",
       "い",
       "しゃ",
-      "い",
-      "ん"
+      "いん"
     ],
     "ends": [
-      0.724,
-      1.257,
-      2.082,
-      2.616,
-      3.091
+      0.5571,
+      1.1064,
+      1.7241,
+      2.3929
     ],
     "exampleRoma": "Ani wa kaishain desu.",
     "exampleReading": "あには会社員[かいしゃいん]です。",
@@ -1199,10 +1157,10 @@ const words = [
       "い"
     ],
     "ends": [
-      0.702,
-      1.339,
-      2.163,
-      2.697
+      0.6183,
+      1.1609,
+      1.8127,
+      2.2448
     ],
     "exampleRoma": "Watashi wa gakusei desu.",
     "exampleReading": "わたしは学生[がくせい]です。",
@@ -1227,16 +1185,14 @@ const words = [
       "い",
       "さ",
       "つ",
-      "か",
-      "ん"
+      "かん"
     ],
     "ends": [
-      0.735,
-      1.269,
-      2.095,
-      2.754,
-      3.477,
-      3.953
+      0.5649,
+      1.1125,
+      1.7341,
+      2.3685,
+      3.0208
     ],
     "exampleRoma": "Ane wa keisatsukan desu.",
     "exampleReading": "あねはけいさつかんです。",
@@ -1257,16 +1213,14 @@ const words = [
     "example": "田中さんは先生です。",
     "translation": "Tanaka is a teacher.",
     "units": [
-      "せ",
-      "ん",
+      "せん",
       "せ",
       "い"
     ],
     "ends": [
-      0.824,
-      1.3,
-      2.124,
-      2.657
+      0.8295,
+      1.4664,
+      1.8985
     ],
     "exampleRoma": "Tanaka-san wa sensei desu.",
     "exampleReading": "田中[たなか]さんは先生[せんせい]です。",
@@ -1292,9 +1246,9 @@ const words = [
       "も"
     ],
     "ends": [
-      0.721,
-      1.422,
-      2.141
+      0.5494,
+      1.1512,
+      1.6444
     ],
     "exampleRoma": "Kodomo ga imasu.",
     "exampleReading": "子[こ]どもがいます。",
@@ -1316,13 +1270,11 @@ const words = [
     "translation": "The exam is tomorrow.",
     "units": [
       "し",
-      "け",
-      "ん"
+      "けん"
     ],
     "ends": [
-      0.705,
-      1.441,
-      1.916
+      0.6068,
+      1.2574
     ],
     "exampleRoma": "Ashita wa shiken desu.",
     "exampleReading": "明日[あした]はしけんです。",
@@ -1343,16 +1295,14 @@ const words = [
     "example": "今日はがんじつです。",
     "translation": "Today is New Year’s Day.",
     "units": [
-      "が",
-      "ん",
+      "がん",
       "じ",
       "つ"
     ],
     "ends": [
-      0.702,
-      1.178,
-      1.795,
-      2.453
+      0.8067,
+      1.3931,
+      1.8944
     ],
     "exampleRoma": "Kyō wa ganjitsu desu.",
     "exampleReading": "今日[きょう]はがんじつです。",
@@ -1380,11 +1330,11 @@ const words = [
       "ひ"
     ],
     "ends": [
-      0.721,
-      1.422,
-      2.141,
-      2.86,
-      3.487
+      0.5494,
+      1.1453,
+      1.7653,
+      2.3942,
+      2.8763
     ],
     "exampleRoma": "Gogatsu itsuka wa kodomo no hi desu.",
     "exampleReading": "五月[ごがつ]五日[いつか]はこどもの日[ひ]です。",
@@ -1405,18 +1355,14 @@ const words = [
     "example": "たんじょうびはいつですか。",
     "translation": "When is your birthday?",
     "units": [
-      "た",
-      "ん",
-      "じょ",
-      "う",
+      "たん",
+      "じょう",
       "び"
     ],
     "ends": [
-      0.749,
-      1.225,
-      1.961,
-      2.52,
-      3.089
+      0.7315,
+      1.4707,
+      1.967
     ],
     "exampleRoma": "Tanjōbi wa itsu desu ka?",
     "exampleReading": "たんじょうびはいつですか。",
@@ -1437,20 +1383,18 @@ const words = [
     "example": "明日はにゅうがくしきです。",
     "translation": "The school entrance ceremony is tomorrow.",
     "units": [
-      "にゅ",
-      "う",
+      "にゅう",
       "が",
       "く",
       "し",
       "き"
     ],
     "ends": [
-      0.613,
-      1.172,
-      1.874,
-      2.511,
-      3.216,
-      3.827
+      0.7857,
+      1.4006,
+      1.9546,
+      2.5803,
+      3.0259
     ],
     "exampleRoma": "Ashita wa nyūgakushiki desu.",
     "exampleReading": "明日[あした]はにゅうがくしきです。",
@@ -1471,16 +1415,14 @@ const words = [
     "example": "ねんれいを書いてください。",
     "translation": "Please write your age.",
     "units": [
-      "ね",
-      "ん",
+      "ねん",
       "れ",
       "い"
     ],
     "ends": [
-      0.719,
-      1.195,
-      1.916,
-      2.449
+      0.8189,
+      1.434,
+      1.8661
     ],
     "exampleRoma": "Nenrei o kaite kudasai.",
     "exampleReading": "ねんれいを書[か]いてください。",
@@ -1502,21 +1444,17 @@ const words = [
     "translation": "Today is Valentine’s Day.",
     "units": [
       "バ",
-      "レ",
-      "ン",
+      "レン",
       "タ",
-      "イ",
-      "ン",
+      "イン",
       "デー"
     ],
     "ends": [
-      0.692,
-      1.413,
-      1.888,
-      2.638,
-      3.171,
-      3.647,
-      4.507
+      0.6008,
+      1.4079,
+      1.9255,
+      2.7246,
+      3.4126
     ],
     "exampleRoma": "Kyō wa Barentaindē desu.",
     "exampleReading": "今日[きょう]はバレンタインデーです。",
@@ -1544,11 +1482,11 @@ const words = [
       "り"
     ],
     "ends": [
-      0.627,
-      1.345,
-      2.063,
-      2.722,
-      3.313
+      0.5971,
+      1.1939,
+      1.8006,
+      2.435,
+      2.9082
     ],
     "exampleRoma": "Sangatsu mikka wa hinamatsuri desu.",
     "exampleReading": "三月[さんがつ]三日[みっか]はひなまつりです。",
@@ -1575,10 +1513,10 @@ const words = [
       "ひ"
     ],
     "ends": [
-      0.725,
-      1.443,
-      2.162,
-      2.79
+      0.5885,
+      1.182,
+      1.8087,
+      2.2908
     ],
     "exampleRoma": "Yama no hi wa yasumi desu.",
     "exampleReading": "山[やま]の日[ひ]は休[やす]みです。",
@@ -1603,8 +1541,8 @@ const words = [
       "つ"
     ],
     "ends": [
-      0.534,
-      1.192
+      0.5503,
+      1.0411
     ],
     "exampleRoma": "Shiken wa itsu desu ka?",
     "exampleReading": "しけんはいつですか。",
@@ -1625,16 +1563,14 @@ const words = [
     "example": "何さいですか。",
     "translation": "How old are you?",
     "units": [
-      "な",
-      "ん",
+      "なん",
       "さ",
       "い"
     ],
     "ends": [
-      0.718,
-      1.193,
-      2.019,
-      2.553
+      0.8054,
+      1.4174,
+      1.8495
     ],
     "exampleRoma": "Nansai desu ka?",
     "exampleReading": "何[なん]さいですか。",
@@ -1659,8 +1595,8 @@ const words = [
       "い"
     ],
     "ends": [
-      0.826,
-      1.36
+      0.6091,
+      1.0325
     ],
     "exampleRoma": "Nana-sai desu.",
     "exampleReading": "七[なな]さいです。",
@@ -1685,8 +1621,8 @@ const words = [
       "つ"
     ],
     "ends": [
-      0.702,
-      1.36
+      0.6183,
+      1.1091
     ],
     "exampleRoma": "Ima wa shigatsu desu.",
     "exampleReading": "今[いま]は四月[しがつ]です。",
@@ -1711,8 +1647,8 @@ const words = [
       "ち"
     ],
     "ends": [
-      0.598,
-      1.252
+      0.5701,
+      1.041
     ],
     "exampleRoma": "Kyō wa jūni-nichi desu.",
     "exampleReading": "今日[きょう]は十二日[じゅうににち]です。",
@@ -1741,12 +1677,12 @@ const words = [
       "た"
     ],
     "ends": [
-      0.724,
-      1.436,
-      2.047,
-      2.765,
-      3.47,
-      4.22
+      0.5571,
+      1.1252,
+      1.6969,
+      2.3061,
+      2.9331,
+      3.3205
     ],
     "exampleRoma": "Nihon kara kimashita.",
     "exampleReading": "日本[にほん]から来[き]ました。",
@@ -1771,8 +1707,8 @@ const words = [
       "ち"
     ],
     "ends": [
-      0.654,
-      1.309
+      0.5959,
+      1.0667
     ],
     "exampleRoma": "Chichi wa sensei desu.",
     "exampleReading": "父[ちち]は先生[せんせい]です。",
@@ -1797,8 +1733,8 @@ const words = [
       "は"
     ],
     "ends": [
-      0.76,
-      1.519
+      0.6197,
+      1.1154
     ],
     "exampleRoma": "Haha wa Nihonjin desu.",
     "exampleReading": "母[はは]は日本人[にほんじん]です。",
@@ -1823,8 +1759,8 @@ const words = [
       "に"
     ],
     "ends": [
-      0.657,
-      1.255
+      0.5391,
+      0.9832
     ],
     "exampleRoma": "Ani wa gakusei desu.",
     "exampleReading": "あには学生[がくせい]です。",
@@ -1849,8 +1785,8 @@ const words = [
       "ね"
     ],
     "ends": [
-      0.657,
-      1.377
+      0.5391,
+      1.0484
     ],
     "exampleRoma": "Ane wa sensei desu.",
     "exampleReading": "あねは先生[せんせい]です。",
@@ -1872,15 +1808,13 @@ const words = [
     "translation": "My younger sister is ten.",
     "units": [
       "い",
-      "も",
-      "う",
+      "もう",
       "と"
     ],
     "ends": [
-      0.534,
-      1.252,
-      1.811,
-      2.534
+      0.5503,
+      1.3248,
+      1.727
     ],
     "exampleRoma": "Imōto wa jussai desu.",
     "exampleReading": "いもうとは十[じゅっ]さいです。",
@@ -1902,15 +1836,13 @@ const words = [
     "translation": "I have a younger brother.",
     "units": [
       "お",
-      "と",
-      "う",
+      "とう",
       "と"
     ],
     "ends": [
-      0.648,
-      1.371,
-      1.93,
-      2.653
+      0.5599,
+      1.2565,
+      1.6588
     ],
     "exampleRoma": "Otōto ga imasu.",
     "exampleReading": "おとうとがいます。",
@@ -1938,11 +1870,11 @@ const words = [
       "こ"
     ],
     "ends": [
-      0.648,
-      1.371,
-      2.092,
-      2.811,
-      3.532
+      0.5599,
+      1.0798,
+      1.6396,
+      2.2686,
+      2.6997
     ],
     "exampleRoma": "Otoko no ko ga imasu.",
     "exampleReading": "男[おとこ]の子[こ]がいます。",
@@ -1968,9 +1900,9 @@ const words = [
       "く"
     ],
     "ends": [
-      0.724,
-      1.478,
-      2.115
+      0.5571,
+      1.1544,
+      1.5794
     ],
     "exampleRoma": "Kazoku wa yonin desu.",
     "exampleReading": "かぞくは四人[よにん]です。",
@@ -1995,8 +1927,8 @@ const words = [
       "れ"
     ],
     "ends": [
-      0.697,
-      1.418
+      0.6076,
+      1.0955
     ],
     "exampleRoma": "Ano hito wa dare desu ka?",
     "exampleReading": "あの人[ひと]はだれですか。",
@@ -2017,16 +1949,12 @@ const words = [
     "example": "かぞくは何人ですか。",
     "translation": "How many people are in your family?",
     "units": [
-      "な",
-      "ん",
-      "に",
-      "ん"
+      "なん",
+      "にん"
     ],
     "ends": [
-      0.718,
-      1.193,
-      1.791,
-      2.267
+      0.8054,
+      1.4994
     ],
     "exampleRoma": "Kazoku wa nannin desu ka?",
     "exampleReading": "かぞくは何人[なんにん]ですか。",
@@ -2047,12 +1975,10 @@ const words = [
     "example": "学生は三人です。",
     "translation": "There are three students.",
     "units": [
-      "に",
-      "ん"
+      "にん"
     ],
     "ends": [
-      0.598,
-      1.073
+      0.6819
     ],
     "exampleRoma": "Gakusei wa sannin desu.",
     "exampleReading": "学生[がくせい]は三人[さんにん]です。",
@@ -2076,7 +2002,7 @@ const words = [
       "と"
     ],
     "ends": [
-      0.723
+      0.3882
     ],
     "exampleRoma": "Haha to ikimasu.",
     "exampleReading": "母[はは]と行[い]きます。",
@@ -2103,10 +2029,10 @@ const words = [
       "ス"
     ],
     "ends": [
-      0.534,
-      1.119,
-      1.711,
-      2.405
+      0.5503,
+      1.167,
+      1.7718,
+      2.2885
     ],
     "exampleRoma": "Igirisu kara kimashita.",
     "exampleReading": "イギリスから来[き]ました。",
@@ -2128,17 +2054,13 @@ const words = [
     "translation": "The teacher is Japanese.",
     "units": [
       "に",
-      "ほ",
-      "ん",
-      "じ",
-      "ん"
+      "ほん",
+      "じん"
     ],
     "ends": [
-      0.598,
-      1.336,
-      1.812,
-      2.429,
-      2.905
+      0.5701,
+      1.3843,
+      2.067
     ],
     "exampleRoma": "Sensei wa Nihonjin desu.",
     "exampleReading": "先生[せんせい]は日本人[にほんじん]です。",
@@ -2159,12 +2081,10 @@ const words = [
     "example": "アメリカ人です。",
     "translation": "I’m American.",
     "units": [
-      "じ",
-      "ん"
+      "じん"
     ],
     "ends": [
-      0.617,
-      1.093
+      0.6559
     ],
     "exampleRoma": "Amerikajin desu.",
     "exampleReading": "アメリカ人[じん]です。",

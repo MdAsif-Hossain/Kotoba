@@ -17,6 +17,9 @@ def check_card(card):
     for key in ("wordReading", "exampleReading", "en", "roma", "exampleRoma", "translation"):
         assert card[key].strip(), (card["id"], key)
     assert len(card["units"]) == len(card["ends"]) > 0
+    reading = re.sub(r"(?:[一-龯]+|[A-Z0-9-]+[ァ-ヶー]*)\[([ぁ-ん・ー]+)\]", r"\1", card["wordReading"])
+    assert "".join(card["units"]) == re.sub("[～()？… 、／・]", "", reading), card["id"]
+    assert all(u[0] not in "ぁぃぅぇぉゃゅょっんーァィゥェォャュョッン" for u in card["units"]), card["id"]
     assert np.all(np.diff([0] + card["ends"]) > 0)
     for mode in ("word", "spell", "example"):
         path = ROOT / "audio" / f"{card['id']}-{mode}.mp3"
@@ -28,6 +31,7 @@ def check_card(card):
             for end in card["ends"]:
                 stop = round(end * rate)
                 assert np.max(np.abs(samples[start:stop])) > 0.05, (path, start)
+                assert np.max(np.abs(samples[stop-round(.06*rate):stop])) < .01, (path, stop)
                 start = stop
 
 
@@ -85,6 +89,8 @@ def check_interface(page):
     assert page.evaluate("document.activeElement.dataset.action") == "study:20"
     click("pick:20")
     click("quick:20-0")
+    click("play:spell")
+    page.wait_for_selector(".spelling .speaking")
     assert not page.locator(".back").is_visible()
     click("flip")
     page.wait_for_selector(".back:visible")
@@ -98,7 +104,16 @@ def check_interface(page):
     click("learn")
     for mode in ("word", "spell", "example"):
         click("play:" + mode)
-        page.wait_for_function("audio.currentTime > 0.05")
+        page.wait_for_function("!audio.paused && audio.currentTime > 0.05")
+        if mode == "spell":
+            page.wait_for_function("audio.ended && !document.querySelector('.speaking')")
+            click("sound:1")
+            page.wait_for_function("!audio.paused && audio.currentTime >= word().ends[0]")
+            click("sound:0")
+            page.wait_for_function("audio.paused && !document.querySelector('.speaking')")
+            assert page.evaluate("Math.abs(audio.currentTime-word().ends[0]) < .1")
+        else:
+            assert not page.locator(".spelling").count()
     click("save")
     page.reload()
     click("saved")
