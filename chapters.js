@@ -1,0 +1,8 @@
+﻿const chapters = [
+  {id:1, title:'Introductions & family', icon:'users-round', cards:words,
+   parts:[['Introductions','user-round',43],['Dates & age','calendar-days',16],['Family','users-round',15]]},
+  {id:2, title:'Objects & shopping', icon:'shopping-bag', cards:chapter2,
+   parts:[['Everyday items','backpack',34],['This & that','languages',9],['Shopping','store',24]]},
+  {id:3, title:'Places & time', icon:'clock', cards:chapter3,
+   parts:[['Places','map-pin',40],['Telling time','clock',17],['Days & plans','calendar-days',16]]}
+]

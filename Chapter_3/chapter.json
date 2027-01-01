@@ -1,0 +1,21 @@
+{
+  "title": "Places & time",
+  "icon": "clock",
+  "parts": [
+    [
+      "Places",
+      "map-pin",
+      40
+    ],
+    [
+      "Telling time",
+      "clock",
+      17
+    ],
+    [
+      "Days & plans",
+      "calendar-days",
+      16
+    ]
+  ]
+}

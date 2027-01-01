@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kotoba · Home</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="words.js"></script>
+<script defer src="icons.js"></script>
+<script defer src="Chapter_2/cards.js"></script>
+<script defer src="Chapter_3/cards.js"></script>
+<script defer src="chapters.js"></script>
+<script defer src="library.js"></script>
+<script defer src="app.js"></script>
+</head>
+<body>
+<header><div class="wrap">
+<button class="brand" data-action="home"><svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="21" fill="#e74d40"/><path fill="white" d="M6 11Q22 15 38 11L36 15Q22 19 8 15zM9 20h26v3H9zM13 16h4l-1 17h-4zm14 0h4l1 17h-4zm-7 0h4v6h-4z"/></svg>Kotoba</button>
+<nav id="nav"></nav></div></header>
+<main class="wrap">
+<section class="hero">
+<div class="eyebrow">JLPT N5 <span></span> Vocabulary</div>
+<h1>Chapter 1</h1>
+<div id="metadata"></div>
+</section>
+<section id="home"></section>
+<div class="layout" hidden>
+<aside id="parts"></aside>
+<section id="workspace" aria-label="Vocabulary practice"></section>
+</div>
+</main>
+<input type="file" id="pack" accept=".json" hidden>
+<dialog></dialog>
+<audio></audio>
+</body></html>

@@ -1,0 +1,21 @@
+{
+  "title": "Objects & shopping",
+  "icon": "shopping-bag",
+  "parts": [
+    [
+      "Everyday items",
+      "backpack",
+      34
+    ],
+    [
+      "This & that",
+      "languages",
+      9
+    ],
+    [
+      "Shopping",
+      "store",
+      24
+    ]
+  ]
+}
