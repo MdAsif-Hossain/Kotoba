@@ -1,0 +1,21 @@
+{
+  "title": "Rules & requests",
+  "icon": "list",
+  "parts": [
+    [
+      "Public spaces",
+      "map-pin",
+      14
+    ],
+    [
+      "Instructions",
+      "list",
+      15
+    ],
+    [
+      "Deadlines",
+      "clock",
+      20
+    ]
+  ]
+}

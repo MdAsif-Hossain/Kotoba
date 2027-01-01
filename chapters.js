@@ -26,5 +26,7 @@
   {id:13, title:'Actions in order', icon:'list', cards:chapter13,
    parts:[["Daily habits", "clock", 11], ["Instructions", "list", 11], ["Start & finish", "check", 8]]},
   {id:14, title:'Clothing & habits', icon:'user-round', cards:chapter14,
-   parts:[["What to wear", "shopping-bag", 24], ["People & work", "users-round", 13], ["How often", "calendar-days", 23]]}
+   parts:[["What to wear", "shopping-bag", 24], ["People & work", "users-round", 13], ["How often", "calendar-days", 23]]},
+  {id:15, title:'Rules & requests', icon:'list', cards:chapter15,
+   parts:[["Public spaces", "map-pin", 14], ["Instructions", "list", 15], ["Deadlines", "clock", 20]]}
 ]
