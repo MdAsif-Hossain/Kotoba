@@ -1,0 +1,21 @@
+{
+  "title": "Preferences & positions",
+  "icon": "users-round",
+  "parts": [
+    [
+      "Likes & skills",
+      "users-round",
+      41
+    ],
+    [
+      "Choosing items",
+      "shopping-bag",
+      23
+    ],
+    [
+      "Where things are",
+      "map-pin",
+      9
+    ]
+  ]
+}

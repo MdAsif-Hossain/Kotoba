@@ -32,35 +32,43 @@ def build(ch):
     else:
         cards=json.loads((folder/'cards.json').read_text(encoding='utf-8-sig'))
     assert len({w['id'] for w in cards})==len(cards)
-    for w in cards:
-        i=w['id']
-        assert (0<=i<1000 if ch==1 else ch*1000<=i<(ch+1)*1000)
-        t=kana(w['wordReading']).replace('～','').replace(' ','').replace('(','、').replace(')','').replace('／','、').replace('・','、')
-        t=t.replace('？','').replace('…','')
-        units=re.findall('[^、][ゃゅょャュョァィゥェォーっッ]*',t)
-        if ch==1:
-            units=w['units']
-            t=''.join(units)
-        w['units']=units
-        w['nativeSpeed']={'word':.75,'example':.75,'spell':.65}
-        chunks=[np.r_[speak(sound(p),.62),np.zeros(13300)] for p in units]
-        w['ends']=(np.cumsum([len(c) for c in chunks])/48000).round(3).tolist()
-        text=re.sub(r'\[[^]]+\]','',w['exampleReading'])
-        ex=w.get('speech',text)
-        spoken=w.get('pronunciation',sound(t))
-        if ch>=4:
-            # Use the reviewed phonetic readings, including particle pronunciations.
-            spoken=sound(spoken)
-            ex=sound(ex)
-        if ch==1:
-            spoken={38:'コンニチワ',60:'ハハ'}.get(i,t)
-            ex={8:'チチワイシャデス。',48:'アシタワニューガクシキデス。',54:'ナンサイデスカ。',60:'ハハワニホンジンデス。',72:'センセーワニホンジンデス。',63:'イモートワジュッサイデス。'}.get(i,ex)
-        print(i,j.g2p(spoken,kana=True),j.g2p(ex,kana=True),flush=True)
-        for mode,x in [('spell',np.concatenate(chunks)),('word',speak(spoken,.68)),('example',speak(ex,.68))]:
-            sf.write(f'audio/{i}-{mode}.mp3',x,48000,compression_level=.15)
+    # Work on one chapter at a time and keep the source order.
+    from concurrent.futures import ProcessPoolExecutor
+    from itertools import repeat
+    with ProcessPoolExecutor(max_workers=4) as pool:
+        cards=list(pool.map(render_card,repeat(ch),cards))
     target=Path('words.js') if ch==1 else folder/'cards.js'
     name='words' if ch==1 else f'chapter{ch}'
     target.write_text(f'const {name} = '+json.dumps(cards,ensure_ascii=False,indent=2),encoding='utf8')
 
-for ch in sys.argv[1:]:
-    build(int(ch))
+def render_card(ch,w):
+    i=w['id']
+    assert (0<=i<1000 if ch==1 else ch*1000<=i<(ch+1)*1000)
+    t=kana(w['wordReading']).replace('～','').replace(' ','').replace('(','、').replace(')','').replace('／','、').replace('・','、')
+    t=t.replace('？','').replace('…','')
+    units=re.findall('[^、][ゃゅょャュョァィゥェォーっッ]*',t)
+    if ch==1:
+        units=w['units']
+        t=''.join(units)
+    w['units']=units
+    w['nativeSpeed']={'word':.75,'example':.75,'spell':.65}
+    chunks=[np.r_[speak(sound(p),.62),np.zeros(13300)] for p in units]
+    w['ends']=(np.cumsum([len(c) for c in chunks])/48000).round(3).tolist()
+    text=re.sub(r'\[[^]]+\]','',w['exampleReading'])
+    ex=w.get('speech',text)
+    spoken=w.get('pronunciation',sound(t))
+    if ch>=4:
+        # Use the reviewed phonetic readings, including particle pronunciations.
+        spoken=sound(spoken)
+        ex=sound(ex)
+    if ch==1:
+        spoken={38:'コンニチワ',60:'ハハ'}.get(i,t)
+        ex={8:'チチワイシャデス。',48:'アシタワニューガクシキデス。',54:'ナンサイデスカ。',60:'ハハワニホンジンデス。',72:'センセーワニホンジンデス。',63:'イモートワジュッサイデス。'}.get(i,ex)
+    print(i,j.g2p(spoken,kana=True),j.g2p(ex,kana=True),flush=True)
+    for mode,x in [('spell',np.concatenate(chunks)),('word',speak(spoken,.68)),('example',speak(ex,.68))]:
+        sf.write(f'audio/{i}-{mode}.mp3',x,48000,compression_level=.15)
+    return w
+
+if __name__=='__main__':
+    for ch in sys.argv[1:]:
+        build(int(ch))
