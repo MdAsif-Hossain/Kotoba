@@ -1,6 +1,6 @@
 # Nihongo Boss
 
-[**Start learning online →**](https://mdasif-hossain.github.io/Nihongo-Boss/)
+[**Start learning online →**](https://mdasif-hossain.github.io/Kotoba/)
 
 Practice Japanese vocabulary for the JLPT N5, one word at a time. Listen to the pronunciation, read a short example, then test yourself with the romaji hidden. Open the app in your browser for free. No download or account is required.
 
