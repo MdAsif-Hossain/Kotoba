@@ -16,5 +16,7 @@
   {id:8, title:'Describing the world', icon:'cloud-sun', cards:chapter8,
    parts:[["Places & people", "users-round", 41], ["Taste & senses", "coffee", 24], ["Experiences", "cloud-sun", 10]]},
   {id:9, title:'Preferences & positions', icon:'users-round', cards:chapter9,
-   parts:[["Likes & skills", "users-round", 41], ["Choosing items", "shopping-bag", 23], ["Where things are", "map-pin", 9]]}
+   parts:[["Likes & skills", "users-round", 41], ["Choosing items", "shopping-bag", 23], ["Where things are", "map-pin", 9]]},
+  {id:10, title:'Comparing things', icon:'layers', cards:chapter10,
+   parts:[["Animals & traits", "user-round", 19], ["Comparisons", "layers", 11], ["Favorites", "cloud-sun", 21]]}
 ]
